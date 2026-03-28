@@ -1,0 +1,14 @@
+{
+    "Introduction": "I don't think we've met before. I'm Ariella. It's nice to meet you.#$b#I came here because I heard the valley has great places to photograph.",
+    "Mon": "It doesn't matter what season it is, Mondays are always slow.",
+    "Tue": "The valley is always beautiful this time of year.",
+    "Wed": "Do you ever stop and admire the flowers?",
+    "Thu": "I wonder where I should photograph today?",
+    "Fri": "I have to edit my photos, I've been putting it off.",
+    "Sat": "Have you found any photogenic spots recently?",
+    "Sun": "An image can capture a thousand words.",
+    "DayEvent_Rainy": "1I want to take photos in the rain, but my camera gets wet.#$b#I'm too lazy to bring an umbrella.",
+    "rainy": "2I want to take photos in the rain, but my camera gets wet.#$b#I'm too lazy to bring an umbrella.",
+    "Rainy": "3I want to take photos in the rain, but my camera gets wet.#$b#I'm too lazy to bring an umbrella.",
+    "AcceptGift_Generic": "Thanks for the gift. I'll put it to use."
+}
