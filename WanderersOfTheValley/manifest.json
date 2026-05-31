@@ -1,0 +1,12 @@
+{
+    "Name": "Wanderers Of The Valley",
+    "Author": "nightgliderr",
+    "Version": "1.0.0",
+    "Description": "Seasonal Travelers",
+    "UniqueID": "nightgliderr.WanderersOfTheValley",
+    "UpdateKeys": [],
+    "ContentPackFor": {
+        "UniqueID": "Pathoschild.ContentPatcher"
+    }
+}
+        
