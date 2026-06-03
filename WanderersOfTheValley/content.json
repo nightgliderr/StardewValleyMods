@@ -35,7 +35,7 @@
             "Action": "EditData",
             "Target": "Data/NPCGiftTastes",
             "Entries": {
-                "Photographer": "Thank you, @! This is the nicest gift ever!/(0)60 (0)205 (0)222 (0)234 (0)253 (0)595/Thanks, @! I'll make good use of this!/(0)392 (0)564/Oh, I don't really like this. Thanks, I guess./(0)607/I never imagined you would give me something like this./(0)303 (0)346 (0)348/Thanks, it's nice./838/"
+                "Photographer": "Thank you, @! This is the nicest gift ever!/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/Thanks, @! I'll make good use of this!/(O)392 (O)564/Oh, I don't really like this. Thanks, I guess./(O)607/I never imagined you would give me something like this./(O)303 (O)346 (O)348/Thanks, it's nice./(O)838/"
             }
         }
     ]
