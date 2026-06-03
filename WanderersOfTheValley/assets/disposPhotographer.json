@@ -1,0 +1,36 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/Characters",
+            "Entries": {
+                "Photographer": {
+                    "Name": "Photographer",
+                    "DisplayName": "Ariella",
+                    "Gender": "Female",
+                    "Age": "Adult",
+                    "Manners": "Polite",
+                    "SocialAnxiety": "Shy",
+                    "Optimism": "Positive",
+                    "BirthSeason": "Spring",
+                    "BirthDay": 22,
+                    "HomeRegion": "Town",
+                    "CanSocialize": true,
+                    "CanBeRomanced": true,
+                    "CanVisitIsland": true,
+                    "SpouseAdopts": true,
+                    "IntroductionsQuest": true,
+                    "ItemDeliveryQuests": false,
+                    "WinterStarParticipant": false,
+                    "Home": [
+                        { "Id": "Default", 
+                        "Location": "Town", 
+                        "Tile": { "X": 27, "Y": 53 }, 
+                        "Direction": "Down" }
+                    ],
+                    "Schedules": [ "Characters/schedules/Photographer" ]
+                }
+            } 
+        }
+    ]
+}
