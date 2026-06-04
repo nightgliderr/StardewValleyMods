@@ -22,6 +22,7 @@
                     "IntroductionsQuest": true,
                     "ItemDeliveryQuests": false,
                     "WinterStarParticipant": false,
+                    "GiftTastes": "Photographer",
                     "Home": [
                         { "Id": "Default", 
                         "Location": "Town", 

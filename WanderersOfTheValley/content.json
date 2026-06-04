@@ -17,7 +17,7 @@
         {
             "LogName":"Dialogue loader",
             "Action": "Load",
-            "Target": "Characters/dialogue/photographer",
+            "Target": "Characters/Dialogue/Photographer",
             "FromFile": "assets/Dialogue/dialoguePhotographer.json"
         },
     	{
@@ -28,8 +28,13 @@
         {
             "LogName": "Ariella Schedule",
             "Action": "Load",
-            "Target": "Characters/schedules/Photographer",
+            "Target": "Characters/Schedules/Photographer",
             "FromFile": "assets/schedulePhotographer.json"
+        },
+        {
+            "LogName": "Heart Events",
+            "Action": "Include",
+            "FromFile": "assets/Events/ForestEvents.json"
         },
         {
             "Action": "EditData",

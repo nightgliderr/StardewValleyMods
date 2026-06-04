@@ -1,0 +1,20 @@
+{
+    "Changes": [
+        {
+            "LogName": "Forest Events",
+            "Action": "EditData",
+            "Target": "Data/Events/Forest",
+            "Entries": {
+                "7770000/t 600 1400/f Photographer 500/k 7770000": 
+                    "spring1/53 26/Photographer 51 26 3 farmer 53 30 0/pause 2000/move farmer 0 -4 3/faceDirection Photographer 1/speak Photographer \"Oh! I didn't see you there.#$b#I'm trying to capture how the light hits the water, but something feels missing...\"/question fork1 \"What do you think makes a great photograph?#Taking it in the moment.#Lighting.#Who cares? Just take the picture.\"/fork 7770001/fork 7770002/fork 7770003/end",
+
+                "7770001": 
+                    "friendship Photographer 50/speak Photographer \"Exactly! A photo should tell a real story, not just look pretty. You get it, @.#$b#Oh, I see a dragonfly.\"/end",
+                "7770002":
+                    "friendship Photographer 20/speak Photographer \"True, the technical side is important. I might be overthinking it.\"/end",
+                "7770003":
+                    "friendship Photographer -50/faceDirection Photographer 0/emote Photographer 12 false/speak Photographer \"Wow. If it's so easy, feel free to try it yourself sometime.\"/faceDirection Photographer 3/end"
+            }
+        }
+    ]
+}
