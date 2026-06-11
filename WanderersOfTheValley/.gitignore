@@ -35,3 +35,6 @@ migration-id.txt
 *.rar
 *.7z
 *.tar.gz
+
+bin/
+obj/
