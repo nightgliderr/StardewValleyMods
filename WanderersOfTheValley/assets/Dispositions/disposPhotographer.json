@@ -6,7 +6,7 @@
             "Entries": {
                 "Photographer": {
                     "Name": "Photographer",
-                    "DisplayName": "Ariella",
+                    "DisplayName": "{{i18n: ariella.displayName}}",
                     "Gender": "Female",
                     "Age": "Adult",
                     "Manners": "Polite",

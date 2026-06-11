@@ -23,13 +23,13 @@
     	{
          "LogName": "Ariella exists",
    		 "Action": "Include",
-   		 "FromFile": "assets/disposPhotographer.json"
+   		 "FromFile": "assets/Dispositions/disposPhotographer.json"
     	},
         {
             "LogName": "Ariella Schedule",
             "Action": "Load",
             "Target": "Characters/Schedules/Photographer",
-            "FromFile": "assets/schedulePhotographer.json"
+            "FromFile": "assets/Schedules/schedulePhotographer.json"
         },
         {
             "LogName": "Heart Events",
@@ -40,7 +40,7 @@
             "Action": "EditData",
             "Target": "Data/NPCGiftTastes",
             "Entries": {
-                "Photographer": "Thank you, @! This is the nicest gift ever!/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/Thanks, @! I'll make good use of this!/(O)392 (O)564/Oh, I don't really like this. Thanks, I guess./(O)607/I never imagined you would give me something like this./(O)303 (O)346 (O)348/Thanks, it's nice./(O)838/"
+                "Photographer": "{{i18n: ariella.gift.love}}/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/{{i18n: ariella.gift.like}}/(O)392 (O)564/{{i18n: ariella.gift.dislike}}/(O)607/{{i18n: ariella.gift.hate}}/(O)303 (O)346 (O)348/{{i18n: ariella.gift.neutral}}/(O)838/"
             }
         }
     ]
