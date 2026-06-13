@@ -6,19 +6,10 @@
             "Target": "Data/Events/Forest",
             "Entries": {
                 "Photographer_2Heart/t 600 1400/f Photographer 500/k Photographer_2Heart": 
-                    "spring1/53 26/Photographer 51 26 3 farmer 53 30 0/skippable/pause 2000/move farmer 0 -4 3/faceDirection Photographer 1/speak Photographer $3\"Oh! I didn't see you there.#$b#$0I'm trying to capture how the light hits the water, but something feels missing...\"/question fork0 \"What do you think makes a great photograph?#Taking it in the moment.#Lighting.#Who cares? Just take the picture.\"/fork photographer_2heart_1/fork photographer_2heart_2/fork photographer_2heart_3/end",
+                    "spring1/53 26/Photographer 51 26 3 farmer 53 30 0/skippable/pause 2000/move farmer 0 -4 3/faceDirection Photographer 1/speak Photographer $3\"Oh! I didn't see you there.#$b#$0I'm trying to capture how the light hits the water, but something feels missing...\"/quickQuestion What do you think makes a great photograph?#Taking it in the moment.#Lighting.#Who cares? Just take the picture.(break)friendship Photographer 50\\emote Photographer 20 false\\speak Photographer $1\"Exactly! A photo should tell a real story, not just look pretty. You get it, @.\"(break)friendship Photographer 20\\emote Photographer 32 false\\speak Photographer \"True, the technical side is important. I might be overthinking it.\"(break)friendship Photographer -50\\faceDirection Photographer 0\\emote Photographer 12 false\\speak Photographer $5\"Wow. If it's so easy, feel free to try it yourself sometime.\"\\faceDirection Photographer 3/end",
 
-                "photographer_2heart_1":
-                    "friendship Photographer 50/speak Photographer $1\"Exactly! A photo should tell a real story, not just look pretty. You get it, @.\"/end",
-                "photographer_2heart_2":
-                    "friendship Photographer 20/speak Photographer \"True, the technical side is important. I might be overthinking it.\"/end",
-                "photographer_2heart_3":
-                    "friendship Photographer -50/faceDirection Photographer 0/emote Photographer 12 false/speak Photographer $5\"Wow. If it's so easy, feel free to try it yourself sometime.\"/faceDirection Photographer 3/end",
-                
                 "Photographer_6Heart/t 1900 2300/f Photographer 1500/k Photographer_6Heart":
-                    "spring1/53 26/Photographer 51 26 3 farmer 53 30 0/skippable/pause 2000/move farmer 0 -4 3/faceDirection Photographer 1/speak Photographer $3\"@! I wasn't expecting you out here so late.\"/faceDirection Photographer 3/pause 2000/speak Photographer \"I won't be capturing anything tonight. I didn't seem to be in the mood.#$b#$1Not everything has to be photographed.\"/question fork0 \"Do you agree?#Experiencing is better.#I never thought about it.\"/fork photographer_6heart_fork/friendship Photographer 50/speak Photographer $1\"I'm glad you think the same way.\"/faceDirection Photographer 1/speak Photographer $4\"Who knows, maybe I'll take your photo one day.\"/end",
-                "photographer_6heart_fork":
-                    "friendship Photographer -20/emote Photographer 12 false/speak Photographer $7\"Yeah, I could tell.\"/end"
+                    "spring1/53 26/Photographer 51 26 3 farmer 53 30 0/skippable/pause 2000/move farmer 0 -4 3/faceDirection Photographer 1/speak Photographer $3\"@! I wasn't expecting you out here so late.\"/faceDirection Photographer 3/pause 2000/speak Photographer \"I won't be capturing anything tonight. I didn't seem to be in the mood.#$b#$1Not everything has to be photographed.\"/quickQuestion Do you agree?#Experiencing is better.#I never thought about it.(break)friendship Photographer 50\\emote Photographer 20 false\\ speak Photographer $1\"I'm glad you think the same way.\"\\faceDirection Photographer 1\\speak Photographer $3\"Who knows, maybe I'll take your photo one day.\"(break)friendship Photographer -20\\emote Photographer 12 false\\speak Photographer $7\"Yeah, I could tell.\"/end"
                 
             }
         }
