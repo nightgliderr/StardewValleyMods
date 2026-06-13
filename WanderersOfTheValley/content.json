@@ -9,10 +9,16 @@
             "FromFile": "assets/Characters/Photographer.png"
         },
         {
-            "LogName": "Portrait Loader",
+            "LogName": "Ariella Portrait Loader",
             "Action": "Load",
             "Target": "Portraits/Photographer",
             "FromFile": "assets/Portraits/Photographer.png"
+        },
+        {
+            "LogName":"Ballerina Portrait loader",
+            "Action": "Load",
+            "Target":"Portraits/Ballerina",
+            "FromFile":"assets/Characters/Ballerina.png"
         },
         {
             "LogName":"Dialogue loader",

@@ -1,0 +1,45 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/Characters",
+            "Entries": {
+                "Ballerina": {
+                    "Name": "Ballerina",
+                    "DisplayName": "Devina",
+                    "Gender": "Female",
+                    "Age":"Adult",
+                    "Manners":"Neutral",
+                    "SocialAnxiety": "Outgoing",
+                    "Optimism":"Positive",
+                    "IsDarkSkinned": true,
+                    "CanBeRomanced": true,
+                    "BirthSeason": "Fall",
+                    "BirthDay": "13",
+                    "HomeRegion": "Town",
+                    "CanSocialize": true,
+                    "SpouseAdopts": null,
+                    "SpouseWantsChildren": true,
+                    "SpouseGiftJealousy": null,
+                    "SpouseGiftJealousyFriendshipChange": -30,
+                    "DumpsterDiveFriendshipEffect": -5,
+                    "Calendar": "HiddenUntilMet",
+                    "SocialTab": "HiddenUntilMet",
+                    "CanReceiveGifts": true,
+                    "CanGreetNearbyCharacters": true,
+                    "IntroductionsQuest":false,
+                    "ItemDeliveryQuests": false,
+                    "WinterStarParticipant": false,
+                    "GiftTastes":"Ballerina",
+                    "Home": [
+                        {   "Id": "Default",
+                            "Location":"Town",
+                            "Tile": {"X": 30, "Y": 53},
+                            "Direction":"Down" }
+                    ],
+                    "Schedules": ["Characters/schedules/Ballerina"]
+                }
+            }
+        }
+    ]
+}
