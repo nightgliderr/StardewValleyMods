@@ -17,8 +17,8 @@
         {
             "LogName":"Ballerina Portrait loader",
             "Action": "Load",
-            "Target":"Portraits/Ballerina",
-            "FromFile":"assets/Characters/Ballerina.png"
+            "Target": "Portraits/Ballerina",
+            "FromFile": "assets/Portraits/Ballerina.png"
         },
         {
             "LogName":"Dialogue loader",
@@ -48,6 +48,33 @@
             "Entries": {
                 "Photographer": "{{i18n: ariella.gift.love}}/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/{{i18n: ariella.gift.like}}/(O)392 (O)564/{{i18n: ariella.gift.dislike}}/(O)607/{{i18n: ariella.gift.hate}}/(O)303 (O)346 (O)348/{{i18n: ariella.gift.neutral}}/(O)838/"
             }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/Locations",
+            "Entries": {
+                "SaloonRoom": {
+                    "CreateOnLoad": {
+                        "MapPath": "Maps/SaloonRoom"
+                    }
+                }
+            }
+        },
+        {
+            "LogName": "Load Custom Saloon Room",
+            "Action": "Load",
+            "Target": "Maps/SaloonRoom",
+            "FromFile": "assets/SaloonRoom.tmx"
+        },
+        {
+            "LogName": "Attach Custom Room to Saloon Bottom",
+            "Action": "EditMap",
+            "Target": "Maps/Saloon",
+            "FromFile": "assets/SaloonRoom.tmx",
+            "FromArea": { "x": 0, "y": 0, "width": 17, "height": 14 },
+            "ToArea": { "x": 19, "y": 25, "width": 17, "height": 14 },
+            "PatchMode": "Overlay",
+            "MapProperties": { "Size": "40 37" }
         }
     ]
 }
