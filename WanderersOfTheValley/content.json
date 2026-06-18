@@ -15,13 +15,13 @@
             "FromFile": "assets/Portraits/Photographer.png"
         },
         {
-            "LogName":"Ballerina Portrait loader",
+            "LogName":"Devina Portrait loader",
             "Action": "Load",
             "Target": "Portraits/Ballerina",
             "FromFile": "assets/Portraits/Ballerina.png"
         },
         {
-            "LogName":"Dialogue loader",
+            "LogName":"Photographer Dialogue loader",
             "Action": "Load",
             "Target": "Characters/Dialogue/Photographer",
             "FromFile": "assets/Dialogue/dialoguePhotographer.json"
@@ -38,9 +38,14 @@
             "FromFile": "assets/Schedules/schedulePhotographer.json"
         },
         {
-            "LogName": "Heart Events",
+            "LogName": "Forest Heart Events",
             "Action": "Include",
             "FromFile": "assets/Events/ForestEvents.json"
+        },
+        {
+            "LogName": "Saloon Heart Events",
+            "Action": "Include",
+            "FromFile": "assets/Events/SaloonEvents.json"
         },
         {
             "Action": "EditData",
@@ -75,6 +80,15 @@
             "ToArea": { "x": 19, "y": 25, "width": 17, "height": 14 },
             "PatchMode": "Overlay",
             "MapProperties": { "Size": "40 37" }
+        },
+        {
+            "LogName": "Removes Vanilla Doorway Collison",
+            "Action": "EditMap",
+            "Target": "Maps/Saloon",
+            "MapTiles": [
+                { "Layer": "Buildings", "Position": { "x": 22, "y": 24 }, "Remove": true },
+                { "Layer": "Front", "Position": { "x": 22, "y": 23 }, "Remove": true }
+            ]
         }
     ]
 }
