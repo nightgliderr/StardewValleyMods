@@ -48,6 +48,11 @@
             "FromFile": "assets/Events/SaloonEvents.json"
         },
         {
+            "LogName": "Mountain Heart Events",
+            "Action": "Include",
+            "FromFile": "assets/Events/MountainEvents.json"
+        },
+        {
             "Action": "EditData",
             "Target": "Data/NPCGiftTastes",
             "Entries": {

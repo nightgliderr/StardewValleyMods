@@ -1,0 +1,13 @@
+{
+    "Changes": [
+        {
+            "LogName": "Mountain Heart Events",
+            "Action": "EditData",
+            "Target": "Data/Events/Mountain",
+            "Entries": {
+                "Photographer_8Heart/t 900 1500/f Photographer 2000/k Photographer_8Heart":
+                "spring1/x y/Photographer x y 1 farmer x y 1/skippable/pause 500/showFrame Photographer 17/cameraNoise/pause 200/move farmer x 0 0/move farmer 0 y 1/showFrame Photographer 20/pause 200/showFrame Photographer 23/pause 100/faceDirection Photographer 3/emote Photographer 32 false/speak Photographer $1\"Hi, @. It's a beautiful day.\"/faceDirection Photographer 1/speak Photographer \"I've taken some really good images today. I'm going to send them over tonight.#$b#Hopefully I will get a good response. It took some time but I figured out a theme.\"/faceDirection Photographer 3/emote farmer 16 false/pause 200/emote Photographer 32 false/speak Photographer $4\"It was all thanks to you. You told me to live in the moment.\"/emote farmer 32 false/speak Photographer $1\"It doesn't even matter whether my images get accepted or not.#$b#What matters is I've found my spark again.\"/move farmer x 0 1/speak Photographer $4\"@, didn't I say I would take your photo one day?#$b#Stand over there, let me get a nice one of you.\"/emote farmer 32 false/move farmer x 0 3/move Photographer x 0 1/show Frame Photographer 17/speak Photographer $1\"Are you ready?\"/emote farmer 32 false/cameraNoise/pause 200/showFrame Photographer 20/pause 100/speak Photographer $1\"@, you look amazing! Come see!\"/move farmer x 0 1/pause 400/speak Photographer $4\"I knew any picture of you would look lovely.\"/emote farmer 32 false/speak Photographer $4\"I won't send this one to anyone ever. This goes in my personal collection.#$b#Everyone important belongs there.\"/emote farmer 20 false/move Photographer x y 0/faceDirection farmer 0/speak Photographer \"This valley will always have a special place in my heart.#$b#Not only for its beauty, but for the people too.\"/pause 200/emote Photographer 20 false/speak Photographer $4\"I am glad to have met you, @.\"/end"
+            }
+        }
+    ]
+}
