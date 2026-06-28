@@ -43,9 +43,9 @@
             "FromFile": "assets/Events/ForestEvents.json"
         },
         {
-            "LogName": "Saloon Heart Events",
+            "LogName": "Leah House Heart Events",
             "Action": "Include",
-            "FromFile": "assets/Events/SaloonEvents.json"
+            "FromFile": "assets/Events/LeahHouseEvents.json"
         },
         {
             "LogName": "Mountain Heart Events",
@@ -58,6 +58,18 @@
             "Entries": {
                 "Photographer": "{{i18n: ariella.gift.love}}/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/{{i18n: ariella.gift.like}}/(O)392 (O)564/{{i18n: ariella.gift.dislike}}/(O)607/{{i18n: ariella.gift.hate}}/(O)303 (O)346 (O)348/{{i18n: ariella.gift.neutral}}/(O)838/"
             }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/Furniture",
+            "Entries": {
+                "WanderersOfTheValley_PhotographerImage": "Ariella's Image/painting/1 1/1 1/1/0/0/Ariella's Image/0/Maps/WanderersOfTheValley_PhotographerImage_Texture"
+            }
+        },
+        {
+            "Action": "Load",
+            "Target": "Maps/WanderersOfTheValley_PhotographerImage_Texture",
+            "FromFile": "assets/PhotographerImage.png"
         },
         {
             "Action": "EditData",
