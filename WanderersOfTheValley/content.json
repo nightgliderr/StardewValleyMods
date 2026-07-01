@@ -63,12 +63,12 @@
             "Action": "EditData",
             "Target": "Data/Furniture",
             "Entries": {
-                "WanderersOfTheValley_PhotographerImage": "Ariella's Image/painting/1 1/1 1/1/0/0/Ariella's Image/0/Maps/WanderersOfTheValley_PhotographerImage_Texture"
+                "WanderersOfTheValley_PhotographerImage": "Ariella's Image/painting/1 2/1 2/1/0/0/Ariella's Image/0/WanderersOfTheValley_PhotographerImage_Texture/true/is_painting"
             }
         },
         {
             "Action": "Load",
-            "Target": "Maps/WanderersOfTheValley_PhotographerImage_Texture",
+            "Target": "WanderersOfTheValley_PhotographerImage_Texture",
             "FromFile": "assets/PhotographerImage.png"
         },
         {
