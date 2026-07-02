@@ -6,5 +6,7 @@
     "Thu": "I wonder where I should photograph today?",
     "Fri": "I have to edit my photos, I've been putting it off.",
     "Sat": "Have you found any photogenic spots recently?",
-    "Sun": "An image can capture a thousand words."
+    "Sun": "An image can capture a thousand words.",
+    "Rainy": "I won't take any images today, the rain would hinder the images.#$b#I'm too lazy to bring an umbrella.",
+    "GreenRain": "How am I supposed to explain this to my clients? They'll think it's fake.#$b#I never thought I'd see something like this before."
 }
