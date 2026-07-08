@@ -1,0 +1,13 @@
+{
+    "Changes": [
+        {
+            "LogName": "Beach Heart Events",
+            "Action": "EditData",
+            "Target": "Data/Events/Beach",
+            "Entries": {
+                "Photographer_10Heart/t 1900 2400/f Photographer 2500/k Photographer_10Heart":
+                "ocean/x y/Photographer x y 2 farmer x y 2/skippable/pause 2000/move farmer x 0 2/move farmer 0 y 2/faceDirection Photographer 1/speak Photographer $4\"Hi.\"/pause 2000/speak Photographer \"I have some great news.#$b#Remember the images I sent? They got accepted!\"$1/pause 100/emote farmer 16 false/quickQuestion #I always knew you could do it.#I'm proud of you.(break)friendship Photographer 50(break)friendship Photographer 20/pause 200/emote Photographer 32 false/speak Photographer $4\"When I found out, I didn't want to celebrate with my publishers.#$b#I had to tell you first.\"/emote farmer 32 false/speak Photographer \"You aren't some random person I gain inspiration from.#$b#I hope you know how much you mean to me.\"$4/end"
+            }
+        }
+    ]
+}

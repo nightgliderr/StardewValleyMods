@@ -33,10 +33,26 @@
                     "WinterStarParticipant": false,
                     "GiftTastes": "Photographer",
                     "Home": [
-                        { "Id": "Default", 
-                        "Location": "Town", 
-                        "Tile": { "X": 27, "Y": 53 }, 
-                        "Direction": "Down" }
+                        { 
+                            "Id": "MarriedOrEngagedHome", 
+                            "Condition": "PLAYER_HAS_RELATIONSHIP Current Photographer Engaged, PLAYER_HAS_RELATIONSHIP Current Photographer Married",
+                            "Location": "Town", 
+                            "Tile": { "X": 27, "Y": 53 }, 
+                            "Direction": "Down" 
+                        },
+                        { 
+                            "Id": "SpringHome", 
+                            "Condition": "LOCATION_SEASON Here spring",
+                            "Location": "Town", 
+                            "Tile": { "X": 27, "Y": 53 }, 
+                            "Direction": "Down" 
+                        },
+                        { 
+                            "Id": "DefaultOffMap",
+                            "Location": "BusStop", 
+                            "Tile": { "X": -10, "Y": -10 }, 
+                            "Direction": "Down" 
+                        }
                     ],
                     "Schedules": [ "Characters/schedules/Photographer" ]
                 }

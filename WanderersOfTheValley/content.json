@@ -26,6 +26,11 @@
             "Target": "Characters/Dialogue/Photographer",
             "FromFile": "assets/Dialogue/dialoguePhotographer.json"
         },
+        {
+            "Action": "Load",
+            "Target": "Characters/Dialogue/MarriageDialoguePhotographer",
+            "FromFile": "assets/Dialogue/dialogueMarriagePhotographer.json"
+        },
     	{
          "LogName": "Ariella exists",
    		 "Action": "Include",
@@ -35,7 +40,25 @@
             "LogName": "Ariella Schedule",
             "Action": "Load",
             "Target": "Characters/Schedules/Photographer",
-            "FromFile": "assets/Schedules/schedulePhotographer.json"
+            "FromFile": "assets/Schedules/schedulePhotographerDefault.json"
+        },
+        {
+            "Action": "Load",
+            "Target": "Characters/Schedules/Photographer",
+            "FromFile": "assets/Schedules/schedulePhotographerAllYear.json",
+            "When": { "Relationship:Photographer": "Married" }
+        },
+        {
+            "LogName": "Hide Ariella from Map Mod in Off-Seasons",
+            "Action": "EditData",
+            "Target": "Mods/Bouhm.NPCMapLocations/NPCs",
+            "Entries": {
+                "Photographer": { "Exclude": true }
+            },
+            "When": {
+                "Season": "summer, fall, winter",
+                "Relationship:Photographer": "Unmarried"
+            }
         },
         {
             "LogName": "Forest Heart Events",
@@ -51,6 +74,11 @@
             "LogName": "Mountain Heart Events",
             "Action": "Include",
             "FromFile": "assets/Events/MountainEvents.json"
+        },
+        {
+            "LogName": "Festival Placements",
+            "Action": "Include",
+            "FromFile": "assets/festivals.json"
         },
         {
             "Action": "EditData",

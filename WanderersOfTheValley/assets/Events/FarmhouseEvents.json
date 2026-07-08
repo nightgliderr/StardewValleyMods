@@ -1,0 +1,13 @@
+{
+    "Changes": [
+        {
+            "LogName": "Beach Heart Events",
+            "Action": "EditData",
+            "Target": "Data/Events/Beach",
+            "Entries": {
+                "Photographer_14Heart/t 600 1100/f Photographer 3500/k Photographer_14Heart":
+                ""
+            }
+        }
+    ]
+}
