@@ -3,20 +3,15 @@
     "Rainy_Day_1": "The rain makes everything look so vibrant and saturated. It's a photographer's dream, really.",
     "Rainy_Night_0": "Rain always sounds relaxing when you're not feeling it.",
     "Rainy_Night_1": "Nights like these make me want to nap on the couch or watch movies all night.",
-    
     "Indoor_Day_0": "Good morning, honey. Don't worry about me, I'm just planning my next photo shoot project.",
     "Indoor_Day_1": "Our home has wonderful natural lighting in the mornings. You picked a great spot for this house.",
     "Indoor_Night_0": "Was it a good day for you? It was for me. $1",
     "Indoor_Night_1": "We should watch a movie together. We haven't in a while.",
     "Indoor_Night_2": "I keep putting off my editing. I have to stop procrastinating. $2",
-
     "funLeave_Photographer": "I'm going for a walk. The weather is nice.",
     "funReturn_Photographer": "Hey, love. How is your day? I had a nice walk.#$b#You should join me sometime.",
-
     "fall_Photographer": "Maybe my next collection should be for Fall...#$b#It certainly is very pretty this time of year.",
-    
     "Outdoor_Day_0": "I'm going to step outside for a bit. The air is nice this time of year.",
-    
     "Mon": "Mondays aren't so slow anymore now that I get to spend them with you.",
     "Tue": "Are you heading out? Make sure to take a break if you get tired, okay?",
     "Wed": "I was thinking about taking some portraits of the farm animals today. They're surprisingly photogenic!",
@@ -24,7 +19,6 @@
     "Fri": "I finally caught up on editing my photos. Now I can just focus on you this weekend.",
     "Sat": "Do you want to go for a walk later? Just the two of us, no cameras allowed.",
     "Sun": "I used to look for the perfect image, but honestly? My favorite view is right here.",
-    
     "OneKid_0": "%kid1 is certainly getting your personality.",
     "OneKid_1": "I should dress %kid1 up and take pictures. I haven't done a proper photoshoot yet.",
     "OneKid_2": "Do you think %kid1 ever gets lonely? $2",
@@ -34,10 +28,8 @@
     "TwoKids_2": "How early is too early to get %kid2 a camera? $1 #$b#I'm kidding. I won't force hobbies onto them.#$b#But wouldn't it be cute if they start documenting their lives that early?",
     "TwoKids_3": "I need to tone myself down. We have six photo albums already and the children are still small. #$b#By the time they are teenagers we might need a new house for all the images. $1",
     "TwoKids_4": "%kid1 and %kid2 were watching you work yesterday.#$b#They are proud of you.",
-
     "SpouseStardrop": "Oh, I have something for you.",
     "Spouse_MonstersInHouse": "Why are there monsters here? They don't belong here! $3",
     "SpouseGiftJealous": "Why did you give someone else a gift? $2",
     "SpouseFarmhouseClutter": "We need to organize this place better."
-
 }

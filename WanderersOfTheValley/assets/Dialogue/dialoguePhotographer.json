@@ -15,23 +15,19 @@
     "DumpsterDiveComment": "Unless you're looking for some art I see no reason for doing that. $7",
     "HitBySlingshot": "Now why would you do that? $5",
     "Saloon_Entry": "I'm hungry, what do you have, Gus?",
-
     "RejectBouquet_NpcAlreadyMarried": "I appreciate the gesture, but I will not compromise my own marriage.",
     "RejectBouquet_AlreadyAccepted_*": "Did you forget you gave me this already?#$b#We can revisit the memory if you'd like. $1",
     "RejectBouquet_Divorced": "Do you really think I'll magically forget what you did? $5#$b#Pathetic. $7",
     "RejectBouquet_VeryLowHearts": "Oh. Sorry, @. I'd rather not.",
     "RejectBouquet_LowHearts": "Sorry, @. I'm not quite ready for that yet.",
-
     "RejectGift_Divorced": "Why would I want anything that came from you? $5",
     "RejectMermaidPendant_Divorced": "You're insane to think I would relive all that again. $5",
     "RejectMermaidPendant_Under8Hearts": "@, it is much too soon to be thinking about that. $7",
     "RejectMermaidPendant_Under10Hearts": "Maybe in a little while I'll be ready for that. $4",
     "RejectMermaidPendant_Under10Hearts_AskedAgain": "I said I'm not ready yet. $7",
     "RejectMermaidPendant_NeedHouseUpgrade": "Oh no, I can't do that. Your house is way too tiny.#$b#No hard feelings, of course.",
-
     "RejectMovieTicket_AlreadyWatchedThisWeek": "I don't want to see the same one again.",
     "RejectMovieTicket_Divorced": "Absolutely not. $7",
-
     "Fair_Judged_PlayerLost_PurpleShorts": "That was hilarous, but don't tell anyone I said that. $1",
     "FlowerDance_Accept_Spouse": "Of course I will! $4",
     "FlowerDance_Accept": "I'd love to, @. $4",
