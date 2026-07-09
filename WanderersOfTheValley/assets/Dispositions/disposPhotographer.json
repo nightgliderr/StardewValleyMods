@@ -6,7 +6,7 @@
             "Entries": {
                 "Photographer": {
                     "Name": "Photographer",
-                    "DisplayName": "{{i18n: ariella.displayName}}",
+                    "DisplayName": "{{i18n:ariella.displayName}}",
                     "Gender": "Female",
                     "Age": "Adult",
                     "Manners": "Polite",
@@ -34,18 +34,18 @@
                     "GiftTastes": "Photographer",
                     "Home": [
                         { 
-                            "Id": "MarriedOrEngagedHome", 
-                            "Condition": "PLAYER_HAS_RELATIONSHIP Current Photographer Engaged, PLAYER_HAS_RELATIONSHIP Current Photographer Married",
+                            "Id": "InRelationshipHome", 
+                            "Condition": "PLAYER_NPC_RELATIONSHIP Any Photographer Engaged, PLAYER_NPC_RELATIONSHIP Any Photographer Married. PLAYER_NPC_RELATIONSHIP Any Photographer Dating",
                             "Location": "Town", 
                             "Tile": { "X": 27, "Y": 53 }, 
-                            "Direction": "Down" 
+                            "Direction": "Down"
                         },
                         { 
                             "Id": "SpringHome", 
-                            "Condition": "LOCATION_SEASON Here spring",
-                            "Location": "Town", 
-                            "Tile": { "X": 27, "Y": 53 }, 
-                            "Direction": "Down" 
+                            "Location": "LeahHouse", 
+                            "Tile": { "X": 12, "Y": 5 }, 
+                            "Direction": "Down",
+                            "When": { "Season": "spring"} 
                         },
                         { 
                             "Id": "DefaultOffMap",

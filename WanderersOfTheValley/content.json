@@ -21,12 +21,13 @@
             "FromFile": "assets/Portraits/Ballerina.png"
         },
         {
-            "LogName":"Photographer Dialogue loader",
+            "LogName": "Photographer Dialogue loader",
             "Action": "Load",
             "Target": "Characters/Dialogue/Photographer",
             "FromFile": "assets/Dialogue/dialoguePhotographer.json"
         },
         {
+            "LogName": "Photographer Marriage Dialogue loader",
             "Action": "Load",
             "Target": "Characters/Dialogue/MarriageDialoguePhotographer",
             "FromFile": "assets/Dialogue/dialogueMarriagePhotographer.json"
@@ -37,16 +38,30 @@
    		 "FromFile": "assets/Dispositions/disposPhotographer.json"
     	},
         {
-            "LogName": "Ariella Schedule",
             "Action": "Load",
-            "Target": "Characters/Schedules/Photographer",
-            "FromFile": "assets/Schedules/schedulePhotographerDefault.json"
+            "Target": "Characters/schedules/Photographer",
+            "FromFile": "assets/Schedules/schedulePhotographerDefault.json",
+            "When": {
+                "Relationship:Photographer": "None, Friendly" 
+            }
         },
         {
             "Action": "Load",
-            "Target": "Characters/Schedules/Photographer",
+            "Target": "Characters/schedules/Photographer",
             "FromFile": "assets/Schedules/schedulePhotographerAllYear.json",
-            "When": { "Relationship:Photographer": "Married" }
+            "When": {
+                "Relationship:Photographer": "Dating, Engaged, Married"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/animationDescriptions",
+            "Entries": {
+                "photographer_sit_down": "27",
+                "photographer_sleep": "30",
+                "photographer_camera_left": "19 19 19 19/23 23 23",
+                "photographer_camera_right": "17 17 17 17/20 20 20"
+            }
         },
         {
             "LogName": "Hide Ariella from Map Mod in Off-Seasons",
@@ -76,6 +91,16 @@
             "FromFile": "assets/Events/MountainEvents.json"
         },
         {
+            "LogName": "Beach Heart Events",
+            "Action": "Include",
+            "FromFile": "assets/Events/BeachEvents.json"
+        },
+        {
+            "LogName": "Farmhouse Heart Events",
+            "Action": "Include",
+            "FromFile": "assets/Events/FarmhouseEvents.json"
+        },
+        {
             "LogName": "Festival Placements",
             "Action": "Include",
             "FromFile": "assets/festivals.json"
@@ -84,7 +109,14 @@
             "Action": "EditData",
             "Target": "Data/NPCGiftTastes",
             "Entries": {
-                "Photographer": "{{i18n: ariella.gift.love}}/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/{{i18n: ariella.gift.like}}/(O)392 (O)564/{{i18n: ariella.gift.dislike}}/(O)607/{{i18n: ariella.gift.hate}}/(O)303 (O)346 (O)348/{{i18n: ariella.gift.neutral}}/(O)838/"
+                "Photographer": "{{i18n:ariella.gift.love}}/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/{{i18n:ariella.gift.like}}/(O)392 (O)564/{{i18n:ariella.gift.dislike}}/(O)607/{{i18n:ariella.gift.hate}}/(O)303 (O)346 (O)348/{{i18n:ariella.gift.neutral}}/(O)838/"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/EngagementDialogue",
+            "Entries": {
+                "Photographer": "I can't believe I am about to be married!$h"
             }
         },
         {
@@ -99,6 +131,15 @@
             "Target": "WanderersOfTheValley_PhotographerImage_Texture",
             "FromFile": "assets/PhotographerImage.png"
         },
+       /* {
+            "Action": "EditData",
+            "Target": "Data/SpouseRooms",
+            "Entries": {
+                "Photographer": {
+                    "MapAsset": "{{FromFile: assets/AriellaSpouseRoom.tmx}}"
+                }
+            }
+        },*/
         {
             "Action": "EditData",
             "Target": "Data/Locations",
