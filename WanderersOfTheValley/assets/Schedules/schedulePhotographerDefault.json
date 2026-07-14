@@ -1,8 +1,7 @@
 {
-    "spring": "0900 Forest 49 24 3 photographer_camera_left \"{{i18n:ariella.holding_camera}}\"/1300 Forest 96 39 2/1430 Mountain 44 18 1/1900 Beach 47 20 2/2200 LeahHouse 14 11 3",
+    "spring": "0900 Forest 49 24 3 photographer_camera_l/1300 Forest 96 39 2/1430 Mountain 44 18 1/1900 Beach 47 20 2/2200 LeahHouse 14 11 3",
     "rain": "1000 LeahHouse 9 5 0/1200 LeahHouse 13 13 2/1500 Saloon 1 18 1/2000 Saloon 40 22 0/2200 LeahHouse 12 5 3",
     "rain2": "",
     "communitycenter_Wed": "0900 Town 26 22 2 photographer_sit_down/1030 CommunityCenter 39 10 0/1230 CommunityCenter 24 9 2 photographer_sit_down/1330 CommunityCenter 14 19 3/1500 Mountain 55 17 3/1800 Town 79 95 2/2000 Saloon 16 20 0/2200 LeahHouse 12 5 3",
     "16": ""
-    
 }

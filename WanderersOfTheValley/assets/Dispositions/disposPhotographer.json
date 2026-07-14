@@ -35,7 +35,7 @@
                     "Home": [
                         { 
                             "Id": "InRelationshipHome", 
-                            "Condition": "PLAYER_NPC_RELATIONSHIP Any Photographer Engaged, PLAYER_NPC_RELATIONSHIP Any Photographer Married. PLAYER_NPC_RELATIONSHIP Any Photographer Dating",
+                            "Condition": "ANY \"PLAYER_NPC_RELATIONSHIP Any Photographer Engaged\" \"PLAYER_NPC_RELATIONSHIP Any Photographer Married\" \"PLAYER_NPC_RELATIONSHIP Any Photographer Dating\"",
                             "Location": "Town", 
                             "Tile": { "X": 27, "Y": 53 }, 
                             "Direction": "Down"

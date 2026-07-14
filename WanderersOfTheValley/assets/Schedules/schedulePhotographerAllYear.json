@@ -1,7 +1,7 @@
 {
-    "spring": "0900 Forest 49 24 3 photographer_camera_left \"{{i18n:ariella.holding_camera}}\"/1300 Forest 96 39 2/1430 Mountain 44 18 1/1900 Beach 47 20 2/2200 LeahHouse 14 11 3",
-    "summer": "1000 Forest 92 20 1/1300 Beach 75 20 3 photographer_camera_left \"{{i18n:ariella.holding_camera}}\"/1530 Beach 84 40 2/1800 Beach 16 24 2/2000 LeahHouse 12 5 3",
-    "summer_Mon": "1000 SeedShop 13 23 0/1030 SeedShop 11 20 0/1200 SeedShop 3 23 0/1230 SeedShop 4 19 0/1300 Beach 75 20 3 photographer_camera_left \"{{i18n:ariella.holding_camera}}\"/1530 Beach 84 40 2/1800 Saloon 1 18 1/2000 LeahHouse 12 5 3",
+    "spring": "0900 Forest 49 24 3 photographer_camera_l \"{{i18n:ariella.holding_camera}}\"/1300 Forest 96 39 2/1430 Mountain 44 18 1/1900 Beach 47 20 2/2200 LeahHouse 14 11 3",
+    "summer": "1000 Forest 92 20 1/1300 Beach 75 20 3 photographer_camera_l \"{{i18n:ariella.holding_camera}}\"/1530 Beach 84 40 2/1800 Beach 16 24 2/2000 LeahHouse 12 5 3",
+    "summer_Mon": "1000 SeedShop 13 23 0/1030 SeedShop 11 20 0/1200 SeedShop 3 23 0/1230 SeedShop 4 19 0/1300 Beach 75 20 3 photographer_camera_l \"{{i18n:ariella.holding_camera}}\"/1530 Beach 84 40 2/1800 Saloon 1 18 1/2000 LeahHouse 12 5 3",
     "fall": "610 Mountain 25 10 1/1500 FarmHouse 9 11 2",
     "winter": "610 Saloon 10 10 2/2000 FarmHouse 9 11 2",
     "rain": "1000 LeahHouse 9 5 0/1200 LeahHouse 13 13 2/1500 Saloon 1 18 1/2000 Saloon 40 22 0/2200 LeahHouse 12 5 3",

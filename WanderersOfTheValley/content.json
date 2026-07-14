@@ -42,7 +42,7 @@
             "Target": "Characters/schedules/Photographer",
             "FromFile": "assets/Schedules/schedulePhotographerDefault.json",
             "When": {
-                "Relationship:Photographer": "None, Friendly" 
+                "Relationship:Photographer": "None, Friendly, Met, Unmet" 
             }
         },
         {
@@ -59,8 +59,8 @@
             "Entries": {
                 "photographer_sit_down": "27",
                 "photographer_sleep": "30",
-                "photographer_camera_left": "19 19 19 19/23 23 23",
-                "photographer_camera_right": "17 17 17 17/20 20 20"
+                "photographer_camera_l": "19/19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 23 23 23 23 23/23",
+                "photographer_camera_r": "17/17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 20 20 20 20 20/20"
             }
         },
         {
@@ -130,7 +130,7 @@
             "Action": "Load",
             "Target": "WanderersOfTheValley_PhotographerImage_Texture",
             "FromFile": "assets/PhotographerImage.png"
-        },
+        }
        /* {
             "Action": "EditData",
             "Target": "Data/SpouseRooms",
@@ -140,7 +140,7 @@
                 }
             }
         },*/
-        {
+        /*{
             "Action": "EditData",
             "Target": "Data/Locations",
             "Entries": {
@@ -175,6 +175,6 @@
                 { "Layer": "Buildings", "Position": { "x": 22, "y": 24 }, "Remove": true },
                 { "Layer": "Front", "Position": { "x": 22, "y": 23 }, "Remove": true }
             ]
-        }
+        }*/
     ]
 }
