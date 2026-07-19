@@ -8,6 +8,11 @@
                     "Id": "Photographer",
                     "Reactions": [
                     {
+                        "Tag":"*",
+                        "Response":"like",
+                        "Dialogue": "That was a pretty good movie.$h"
+                    },
+                    {
                         "Tag": "horror", 
                         "Response": "dislike", 
                         "Dialogue": "Oh dear... I can't look! Please tell me when the scary part is over.$s"
@@ -35,7 +40,7 @@
                     {
                         "Tag": "romance",
                         "Response": "like",
-                        "Dialogue": "That was a pretty good movie.$h"
+                        "Dialogue": "I'm not always one for romance, but I liked it.$h"
                     }
                     ]
                 }

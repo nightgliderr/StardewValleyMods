@@ -103,7 +103,6 @@
             "FromFile": "assets/Events/FarmhouseEvents.json"
         },
         {
-            "LogName": "Festival Placements",
             "Action": "Include",
             "FromFile": "assets/data/festivals.json"
         },
@@ -116,7 +115,7 @@
             "LogName": "Movie Concessions",
             "Action":"Include",
             "FromFile":"assets/data/movieConcessions.json"
-        }
+        },
         {
             "LogName": "Movie Reactions",
             "Action": "Include",
@@ -140,15 +139,11 @@
             "Action": "Load",
             "Target": "WanderersOfTheValley_PhotographerImage_Texture",
             "FromFile": "assets/PhotographerImage.png"
+        },
+        {
+            "Action": "Load",
+            "Target": "Maps/WanderersOfTheValley_SpouseRoomMap",
+            "FromFile": "assets/PhotographerSpouseRoom.json" 
         }
-       /* {
-            "Action": "EditData",
-            "Target": "Data/SpouseRooms",
-            "Entries": {
-                "Photographer": {
-                    "MapAsset": "{{FromFile: assets/AriellaSpouseRoom.tmx}}"
-                }
-            }
-        },*/
     ]
 }

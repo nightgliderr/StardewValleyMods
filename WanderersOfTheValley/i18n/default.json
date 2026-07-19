@@ -9,5 +9,10 @@
     "ariella.gift.neutral": "Thanks, it's nice",
 
     //SCHEDULE DIALOGUE RESPONSES
-    "ariella.holding_camera": "Hold on... Let me get this picture right."
+    "ariella.holding_camera": "Hold on... Let me get this picture right.",
+
+    //PHOTOGRAPHER SPOUSE ROOM FURNITURE 
+    "WanderersOfTheValley.ariella_book": "The book has annotations written by Ariella. Each page is covered in ink scribbles.",
+    "WanderersOfTheValley.ariella.bookshelf": "Most books are photo albums of landscapes from around the world.",
+    "WanderersOfTheValley.ariella.landscape":"One of Ariella's most recent images."
 }

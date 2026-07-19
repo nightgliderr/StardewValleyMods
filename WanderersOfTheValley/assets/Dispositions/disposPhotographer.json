@@ -20,7 +20,7 @@
                     "CanVisitIsland": true,
                     "SpouseAdopts": null,
                     "SpouseWantsChildren": true,
-                    "SpouseGiftJealousy": null,
+                    "SpouseGiftJealousy": "Basic",
                     "SpouseGiftJealousyFriendshipChange": -30,
                     "DumpsterDiveFriendshipEffect": -5,
                     "IsDarkSkinned":false,
@@ -32,6 +32,15 @@
                     "ItemDeliveryQuests": false,
                     "WinterStarParticipant": false,
                     "GiftTastes": "Photographer",
+                    "SpouseRoom": null,/*{
+                        "MapAsset": "WanderersOfTheValley_SpouseRoomMap",
+                        "MapSourceRect": {
+                            "X": 0,
+                            "Y": 0,
+                            "Width": 6,
+                            "Height": 9 
+                        }
+                    },*/
                     "Home": [
                         { 
                             "Id": "InRelationshipHome", 
