@@ -8,7 +8,7 @@
                 "Photographer": "21 65 1 $1\"My favorite childhood memories were always running around collecting eggs.#$b#And candy, of course.\""
             }
         },
-                {
+        {
             "LogName": "Ariella Flower Dance Festival",
             "Action": "EditData",
             "Target": "Data/Festivals/FlowerDance",

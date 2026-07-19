@@ -1,0 +1,12 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/NPCGiftTastes",
+            "Entries": {
+                "Photographer": "{{i18n:ariella.gift.love}}/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/{{i18n:ariella.gift.like}}/(O)392 (O)564/{{i18n:ariella.gift.dislike}}/(O)607/{{i18n:ariella.gift.hate}}/(O)303 (O)346 (O)348/{{i18n:ariella.gift.neutral}}/(O)838/"
+            }
+        }
+		
+    ]
+}

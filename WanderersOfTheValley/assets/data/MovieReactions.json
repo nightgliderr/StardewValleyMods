@@ -1,0 +1,45 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/MoviesReactions",
+            "Entries": {
+                "Photographer": {
+                    "Id": "Photographer",
+                    "Reactions": [
+                    {
+                        "Tag": "horror", 
+                        "Response": "dislike", 
+                        "Dialogue": "Oh dear... I can't look! Please tell me when the scary part is over.$s"
+                    },
+                    {
+                        "MovieIds": [ "natural_wonders"],
+                        "Response": "love", 
+                        "Dialogue": "This was great! Did you see how well they captured it? I wish I could do that.$h"
+                    },
+                    {
+                        "MovieIds": [ "wumbus" ], 
+                        "Response": "like", 
+                        "Dialogue": "Well, that was certainly... strange! But it had its charms.$h"
+                    },
+                    {
+                        "Tag": "comedy",
+                        "Response":"dislike",
+                        "Dialogue": "Let's watch something else next time."
+                    },
+                    {
+                        "Tag": "sci-fi",
+                        "Response": "love",
+                        "Dialogue": "Let's watch this movie again sometime!$h"
+                    },
+                    {
+                        "Tag": "romance",
+                        "Response": "like",
+                        "Dialogue": "That was a pretty good movie.$h"
+                    }
+                    ]
+                }
+            }
+        }
+    ]
+}
