@@ -3,18 +3,48 @@
         {
             "LogName": "Ariella Egg Festival",
             "Action": "EditData",
-            "Target": "Data/Festivals/EggFestival",
+            "Target": "Data/Festivals/spring13",
             "Entries": {
-                "Photographer": "21 65 1 $1\"My favorite childhood memories were always running around collecting eggs.#$b#And candy, of course.\""
-            }
+                "Photographer": "{{i18n:ariella.EggFestival}}",
+                "Photographer_y2": "{{i18n:ariella.EggFestival_y2}}"
+            },
+            "TextOperations": [
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "Set-Up_additionalCharacters"],
+                    "Value": "Photographer 21 65 right",
+                    "Delimiter": "/"
+                },
+                {
+                    "Operation": "Append",
+                    "Target": ["Entries", "Set-Up_additionalCharacters_y2" ],
+                    "Value": "Photographer 21 65 right",
+                    "Delimiter": "/"
+                },
+                {
+   				    "Operation": "Append",
+   				    "Target": ["Entries", "MainEvent_additionalCharacters"],
+   				    "Value": "Photographer 21 65 right",
+   				    "Delimiter": "/"
+				}
+            ]
         },
         {
             "LogName": "Ariella Flower Dance Festival",
             "Action": "EditData",
-            "Target": "Data/Festivals/FlowerDance",
+            "Target": "Data/Festivals/spring24",
             "Entries": {
-                "Photographer": "11 21 2 \"I've never been much of a dancer. Maybe it will change today.\""
-            }
+                "Photographer": "{{i18n:ariella.FlowerDance}}",
+                "Photographer_y2": "{{i18n:ariella.FlowerDance_y2}}"
+            },
+            "TextOperations": [
+				{
+   				    "Operation": "Append",
+   				    "Target": ["Entries", "Set-Up_additionalCharacters"],
+   				    "Value": "Photographer 11 21 down",
+   				    "Delimiter": "/"
+				}
+			]
         }
     ]
 }

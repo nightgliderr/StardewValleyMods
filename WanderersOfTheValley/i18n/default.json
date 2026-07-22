@@ -14,5 +14,11 @@
     //PHOTOGRAPHER SPOUSE ROOM FURNITURE 
     "WanderersOfTheValley.ariella_book": "The book has annotations written by Ariella. Each page is covered in ink scribbles.",
     "WanderersOfTheValley.ariella.bookshelf": "Most books are photo albums of landscapes from around the world.",
-    "WanderersOfTheValley.ariella.landscape":"One of Ariella's most recent images."
+    "WanderersOfTheValley.ariella.landscape":"One of Ariella's most recent images.",
+
+    // FESTIVAL DIALOGUE
+    "ariella.EggFestival": "My favorite childhood memories were always running around collecting eggs.#$b#And candy, of course. $1",
+    "ariella.EggFestival_y2": "Vince said he would give me his supply of candy if I helped find him eggs.#$b#I obviously said no. Though very tempting.",
+    "ariella.FlowerDance": "I've never been much of a dancer. Maybe it will change today.",
+    "ariella.FlowerDance_y2": "It's a beautiful day to dance. I shoud've brought my camera.#$b#You think I can grab it and make it back in time?"
 }
