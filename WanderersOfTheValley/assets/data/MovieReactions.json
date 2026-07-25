@@ -51,7 +51,12 @@
                         "Tag":"*",
                         "Response":"like",
                         "Dialogue": "Thanks for bringing me, @.$h"
-                        }
+                        },
+                        {
+                        "Tag": "horror", 
+                        "Response": "like", 
+                        "Dialogue": "Oh that was fun! Let's watch another sometime! $h"
+                    }
                     ]
                 }
             }

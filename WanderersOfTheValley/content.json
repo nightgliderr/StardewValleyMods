@@ -52,13 +52,6 @@
         },
         {
             "Action": "EditData",
-            "Target": "Data/EngagementDialogue",
-            "Entries": {
-                "Photographer": "I can't believe I'm about to be married!$h"
-            }
-        },
-        {
-            "Action": "EditData",
             "Target": "Data/Furniture",
             "Entries": {
                 "WanderersOfTheValley_PhotographerImage": "Ariella's Image/painting/1 2/1 2/1/0/0/Ariella's Image/0/WanderersOfTheValley_PhotographerImage_Texture/true/is_painting"
@@ -87,6 +80,36 @@
    		 "Action": "Include",
    		 "FromFile": "assets/Dispositions/disposBallerina.json"
     	},
+        {
+            "LogName": "Default Schedule Ballerina",
+            "Action": "Load",
+            "Target": "Characters/schedules/Ballerina",
+            "FromFile": "assets/Schedules/scheduleBallerinaDefault.json",
+            "When": {
+                "Relationship:Ballerina": "None, Friendly, Met, Unmet" 
+            }
+        },
+        {
+            "LogName": "Year Schedule Ballerina",
+            "Action": "Load",
+            "Target": "Characters/schedules/Ballerina",
+            "FromFile": "assets/Schedules/scheduleBallerinaAllYear.json",
+            "When": {
+                "Relationship:Ballerina": "Dating, Engaged, Married"
+            }
+        },
+        {
+            "LogName": "Ballerina Dialogue loader",
+            "Action": "Load",
+            "Target": "Characters/Dialogue/Ballerina",
+            "FromFile": "assets/Dialogue/dialogueBallerina.json"
+        },
+        {
+            "LogName": "Ballerina Marriage Dialogue loader",
+            "Action": "Load",
+            "Target": "Characters/Dialogue/MarriageDialogueBallerina",
+            "FromFile": "assets/Dialogue/dialogueMarriageBallerina.json"
+        },
         
         //General
         {
@@ -97,6 +120,14 @@
                 "photographer_sleep": "30",
                 "photographer_camera_l": "19/19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 23 23 23 23 23/23",
                 "photographer_camera_r": "17/17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 20 20 20 20 20/20"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/EngagementDialogue",
+            "Entries": {
+                "Photographer": "I can't believe I'm about to be married!$h",
+                "Ballerina": "I'm so glad we will spend the rest of our lives together. $h"
             }
         },
         {
