@@ -12,6 +12,7 @@ This project is currently in early development. At the moment, it includes one i
   - Unique dialogue
   - Personalized schedule
   - Basic relationship interactions
+- Second NPC framework 
 
 ---
 
@@ -24,9 +25,6 @@ This mod is actively in development. Upcoming additions include:
   - Custom dialogue systems
   - Friendship and heart events
   - Daily schedules and routines
-
-- Expanded Saloon area:
-  - Additional rooms added to the Stardew Valley Saloon
 
 ---
 
