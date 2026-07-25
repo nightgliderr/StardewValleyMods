@@ -2,6 +2,7 @@
     "Format": "2.9.0",
     "Changes":
     [
+        //Npc #1
         {
             "LogName": "Sprite Loader",
             "Action": "Load",
@@ -13,12 +14,6 @@
             "Action": "Load",
             "Target": "Portraits/Photographer",
             "FromFile": "assets/Portraits/Photographer.png"
-        },
-        {
-            "LogName":"Devina Portrait loader",
-            "Action": "Load",
-            "Target": "Portraits/Ballerina",
-            "FromFile": "assets/Portraits/Ballerina.png"
         },
         {
             "LogName": "Photographer Dialogue loader",
@@ -57,24 +52,51 @@
         },
         {
             "Action": "EditData",
+            "Target": "Data/EngagementDialogue",
+            "Entries": {
+                "Photographer": "I can't believe I'm about to be married!$h"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Data/Furniture",
+            "Entries": {
+                "WanderersOfTheValley_PhotographerImage": "Ariella's Image/painting/1 2/1 2/1/0/0/Ariella's Image/0/WanderersOfTheValley_PhotographerImage_Texture/true/is_painting"
+            }
+        },
+        {
+            "Action": "Load",
+            "Target": "WanderersOfTheValley_PhotographerImage_Texture",
+            "FromFile": "assets/PhotographerImage.png"
+        },
+        {
+            "Action": "Load",
+            "Target": "Maps/WanderersOfTheValley_SpouseRoomMap",
+            "FromFile": "assets/PhotographerSpouseRoom.json" 
+        },
+
+        //Npc #2
+        {
+            "LogName":"Devina Portrait loader",
+            "Action": "Load",
+            "Target": "Portraits/Ballerina",
+            "FromFile": "assets/Portraits/Ballerina.png"
+        },
+        {
+         "LogName": "Devina exists",
+   		 "Action": "Include",
+   		 "FromFile": "assets/Dispositions/disposBallerina.json"
+    	},
+        
+        //General
+        {
+            "Action": "EditData",
             "Target": "Data/animationDescriptions",
             "Entries": {
                 "photographer_sit_down": "27",
                 "photographer_sleep": "30",
                 "photographer_camera_l": "19/19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 19 23 23 23 23 23/23",
                 "photographer_camera_r": "17/17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 17 20 20 20 20 20/20"
-            }
-        },
-        {
-            "LogName": "Hide Ariella from Map Mod in Off-Seasons",
-            "Action": "EditData",
-            "Target": "Mods/Bouhm.NPCMapLocations/NPCs",
-            "Entries": {
-                "Photographer": { "Exclude": true }
-            },
-            "When": {
-                "Season": "summer, fall, winter",
-                "Relationship:Photographer": "Unmarried"
             }
         },
         {
@@ -121,29 +143,17 @@
             "Action": "Include",
             "FromFile": "assets/data/MovieReactions.json"
         },
-        {
+                {
+            "LogName": "Hide Ariella from Map Mod in Off-Seasons",
             "Action": "EditData",
-            "Target": "Data/EngagementDialogue",
+            "Target": "Mods/Bouhm.NPCMapLocations/NPCs",
             "Entries": {
-                "Photographer": "I can't believe I'm about to be married!$h"
+                "Photographer": { "Exclude": true }
+            },
+            "When": {
+                "Season": "summer, fall, winter",
+                "Relationship:Photographer": "Unmarried"
             }
-        },
-        {
-            "Action": "EditData",
-            "Target": "Data/Furniture",
-            "Entries": {
-                "WanderersOfTheValley_PhotographerImage": "Ariella's Image/painting/1 2/1 2/1/0/0/Ariella's Image/0/WanderersOfTheValley_PhotographerImage_Texture/true/is_painting"
-            }
-        },
-        {
-            "Action": "Load",
-            "Target": "WanderersOfTheValley_PhotographerImage_Texture",
-            "FromFile": "assets/PhotographerImage.png"
-        },
-        {
-            "Action": "Load",
-            "Target": "Maps/WanderersOfTheValley_SpouseRoomMap",
-            "FromFile": "assets/PhotographerSpouseRoom.json" 
         }
     ]
 }

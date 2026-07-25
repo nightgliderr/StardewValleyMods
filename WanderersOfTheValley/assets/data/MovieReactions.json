@@ -43,6 +43,16 @@
                         "Dialogue": "I'm not always one for romance, but I liked it.$h"
                     }
                     ]
+                },
+                "Ballerina": {
+                    "Id": "Ballerina",
+                    "Reactions": [
+                        {
+                        "Tag":"*",
+                        "Response":"like",
+                        "Dialogue": "Thanks for bringing me, @.$h"
+                        }
+                    ]
                 }
             }
         }

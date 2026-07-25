@@ -6,7 +6,7 @@
             "Entries": {
                 "Ballerina": {
                     "Name": "Ballerina",
-                    "DisplayName": "Devina",
+                    "DisplayName": "{{i18n:devina.displayName}}",
                     "Gender": "Female",
                     "Age":"Adult",
                     "Manners":"Neutral",

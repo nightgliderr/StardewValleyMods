@@ -1,5 +1,6 @@
 {
     "ariella.displayName": "Ariella",
+    "devina.displayName": "Devina",
     
     //GIFT RESPONSES
     "ariella.gift.love": "Thank you @! This is the nicest gift ever!",
@@ -7,6 +8,12 @@
     "ariella.gift.dislike":"Oh, I don't really like this. Thanks, I guess.",
     "ariella.gift.hate": "I never imagined you would give me something like this.",
     "ariella.gift.neutral": "Thanks, it's nice",
+
+    "devina.gift.love": "Oh wow, this is such a lovely gift. Thank you, @. $h",
+    "devina.gift.like": "It's a great gift, @.",
+    "devina.gift.dislike": "Mmm... It's fine.",
+    "devina.gift.hate": "I'd prefer that you never give this ever again. $5",
+    "devina.gift.neutral": "Thank you.",
 
     //SCHEDULE DIALOGUE RESPONSES
     "ariella.holding_camera": "Hold on... Let me get this picture right.",
@@ -20,5 +27,10 @@
     "ariella.EggFestival": "My favorite childhood memories were always running around collecting eggs.#$b#And candy, of course. $1",
     "ariella.EggFestival_y2": "Vince said he would give me his supply of candy if I helped find him eggs.#$b#I obviously said no. Though very tempting.",
     "ariella.FlowerDance": "I've never been much of a dancer. Maybe it will change today.",
-    "ariella.FlowerDance_y2": "It's a beautiful day to dance. I shoud've brought my camera.#$b#You think I can grab it and make it back in time?"
+    "ariella.FlowerDance_y2": "It's a beautiful day to dance. I shoud've brought my camera.#$b#You think I can grab it and make it back in time?",
+
+    "devina.EggFestival":"",
+    "devina.EggFestival_y2":"",
+    "devina.FlowerDance": "",
+    "devina.FlowerDance_y2": ""
 }

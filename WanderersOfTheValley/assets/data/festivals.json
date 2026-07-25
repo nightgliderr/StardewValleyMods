@@ -1,12 +1,14 @@
 {
     "Changes": [
         {
-            "LogName": "Ariella Egg Festival",
+            "LogName": "Egg Festival",
             "Action": "EditData",
             "Target": "Data/Festivals/spring13",
             "Entries": {
                 "Photographer": "{{i18n:ariella.EggFestival}}",
-                "Photographer_y2": "{{i18n:ariella.EggFestival_y2}}"
+                "Photographer_y2": "{{i18n:ariella.EggFestival_y2}}",
+                "Ballerina": "{{i18n:devina.EggFestival}}",
+                "Ballerina_y2": "{{i18n:devina.EggFestival_y2}}"
             },
             "TextOperations": [
                 {
@@ -30,12 +32,14 @@
             ]
         },
         {
-            "LogName": "Ariella Flower Dance Festival",
+            "LogName": "Flower Dance Festival",
             "Action": "EditData",
             "Target": "Data/Festivals/spring24",
             "Entries": {
                 "Photographer": "{{i18n:ariella.FlowerDance}}",
-                "Photographer_y2": "{{i18n:ariella.FlowerDance_y2}}"
+                "Photographer_y2": "{{i18n:ariella.FlowerDance_y2}}",
+                "Ballerina": "{{i18n:devina.FlowerDance}}",
+                "Ballerina_y2": "{{i18n:devina.FlowerDance_y2s}}"
             },
             "TextOperations": [
 				{
