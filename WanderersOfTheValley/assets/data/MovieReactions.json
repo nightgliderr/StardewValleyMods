@@ -5,58 +5,174 @@
             "Target": "Data/MoviesReactions",
             "Entries": {
                 "Photographer": {
-                    "Id": "Photographer",
+                    "NPCName": "{{i18n:ariella.displayName}}",
                     "Reactions": [
+					{
+						"Tag": "*",
+						"Response": "like",
+						"Whitelist": [],
+						"SpecialResponses": {
+							"BeforeMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "I can't wait to see it! I always like watching movies. $h"
+							},
+							"DuringMovie": {
+								"ResponsePoint": null,
+								"Script": "message \"Ariella watches with a fixated gaze. She glances at you and smiles.\"",
+								"Text": "Why aren't you watching? Don't miss it. $4"
+							},
+							"AfterMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "That was a great movie! $h"
+							}
+						},
+						"ID": "reaction_0"
+					},
+					{
+						"Tag": "horror",
+						"Response": "dislike",
+						"Whitelist": [],
+						"SpecialResponses": {
+							"BeforeMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "I hope it's not too scary. I can't handle jumpscares."
+							},
+							"DuringMovie": {
+								"ResponsePoint": null,
+								"Script": "message \"Ariella is shielding her face with her hands.\"",
+								"Text": "Oh dear... I can't look! Please tell me when the scary part is over.$s"
+							},
+							"AfterMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "Take me to a happier movie next time. $7"
+							}
+						},
+						"ID": "reaction_1"
+					},
                     {
-                        "Tag":"*",
-                        "Response":"like",
-                        "Dialogue": "That was a pretty good movie.$h"
-                    },
+						"Tag": "spring_movie_1",
+						"Response": "love",
+						"Whitelist": [],
+						"SpecialResponses": {
+							"BeforeMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "Oh, I love this kind of movie! $h"
+							},
+							"DuringMovie": {
+								"ResponsePoint": null,
+								"Script": "message \"Ariella watches the screen with a smile on her lips\"",
+								"Text": ""
+							},
+							"AfterMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "This was great! Did you see how well they captured it? I wish I could do that.$h"
+							}
+						},
+						"ID": "reaction_2"
+					},
                     {
-                        "Tag": "horror", 
-                        "Response": "dislike", 
-                        "Dialogue": "Oh dear... I can't look! Please tell me when the scary part is over.$s"
-                    },
-                    {
-                        "MovieIds": [ "natural_wonders"],
-                        "Response": "love", 
-                        "Dialogue": "This was great! Did you see how well they captured it? I wish I could do that.$h"
-                    },
-                    {
-                        "MovieIds": [ "wumbus" ], 
-                        "Response": "like", 
-                        "Dialogue": "Well, that was certainly... strange! But it had its charms.$h"
-                    },
-                    {
-                        "Tag": "comedy",
-                        "Response":"dislike",
-                        "Dialogue": "Let's watch something else next time."
-                    },
-                    {
-                        "Tag": "sci-fi",
-                        "Response": "love",
-                        "Dialogue": "Let's watch this movie again sometime!$h"
-                    },
-                    {
-                        "Tag": "romance",
-                        "Response": "like",
-                        "Dialogue": "I'm not always one for romance, but I liked it.$h"
-                    }
+						"Tag": "winter_movie_1",
+						"Response": "love",
+						"Whitelist": [],
+						"SpecialResponses": {
+							"BeforeMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "Oh, I love this kind of movie! $h"
+							},
+							"DuringMovie": {
+								"ResponsePoint": null,
+								"Script": "message \"Ariella watches the screen with a smile on her lips. She glances at you and her smile widens.\"",
+								"Text": ""
+							},
+							"AfterMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "What a lovely movie. I could watch it a dozen times and not get bored. $4"
+							}
+						},
+						"ID": "reaction_3"
+					}
                     ]
                 },
                 "Ballerina": {
-                    "Id": "Ballerina",
+                    "NPCName": "{{i18n:devina.displayName}}",
                     "Reactions": [
-                        {
-                        "Tag":"*",
-                        "Response":"like",
-                        "Dialogue": "Thanks for bringing me, @.$h"
-                        },
-                        {
-                        "Tag": "horror", 
-                        "Response": "like", 
-                        "Dialogue": "Oh that was fun! Let's watch another sometime! $h"
-                    }
+                    {
+                        "Tag": "*",
+						"Response": "like",
+						"Whitelist": [],
+						"SpecialResponses": {
+							"BeforeMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "I hope it's a good movie. $h"
+							},
+							"DuringMovie": {
+								"ResponsePoint": null,
+								"Script": "message \"Devina leans back comfortably and has a snack.\"",
+								"Text": ""
+							},
+							"AfterMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "That was a great movie! Let's do this again sometime. $h"
+							}
+						},
+						"ID": "reaction_0"
+					},	
+                    {
+                        "Tag": "horror",
+						"Response": "love",
+						"Whitelist": [],
+						"SpecialResponses": {
+							"BeforeMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "Make sure to not get too scared! $h"
+							},
+							"DuringMovie": {
+								"ResponsePoint": null,
+								"Script": "message \"Devina leans forward with a fixated gaze. She doesn't flinch from a jumpscare.\"",
+								"Text": "C'mon, that wasn't even that bad."
+							},
+							"AfterMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "That was a great movie! Let's watch it again sometime! $h"
+							}
+						},
+						"ID": "reaction_1"
+					},
+                    {
+                        "Tag": "comedy",
+						"Response": "dilike",
+						"Whitelist": [],
+						"SpecialResponses": {
+							"BeforeMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "I've never been one for comedy, we'll see."
+							},
+							"DuringMovie": {
+								"ResponsePoint": null,
+								"Script": "message \"Devina watches through half-closed eyes.\"",
+								"Text": ""
+							},
+							"AfterMovie": {
+								"ResponsePoint": null,
+								"Script": "",
+								"Text": "It was an alright comedy. I didn't find it as funny as I should."
+							}
+						},
+						"ID": "reaction_2"
+					}
                     ]
                 }
             }

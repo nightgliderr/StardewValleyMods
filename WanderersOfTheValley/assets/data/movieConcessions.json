@@ -5,7 +5,7 @@
 			"Target": "Data/ConcessionTastes",
 			"Entries": { 
 				"Photographer": {
-					"Name": "Ariella",
+					"Name": "{{i18n:ariella.displayName}}",
 					"LovedTags": [
 						"Sweet",
                         "Salty",
@@ -24,15 +24,23 @@
 					]
 				},
 				"Ballerina": {
-					"Name": "Devina",
+					"Name": "{{i18n:devina.displayName}}",
 					"LovedTags": [
-
+						"Healthy",
+						"Salty",
+						"Gourmet"
 					],
 					"LikedTags": [
-
+						"Sweet",
+						"Burger",
+						"Sour",
+						"Sandwich"
 					],
 					"DislikedTags": [
-						
+						"Joja",
+						"Candy",
+						"Hot",
+						"Fatty"
 					]
 				} 
 			}
