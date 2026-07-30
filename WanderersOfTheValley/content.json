@@ -4,7 +4,7 @@
     [
         //Npc #1
         {
-            "LogName": "Sprite Loader",
+            "LogName": "Ariella Sprite Loader",
             "Action": "Load",
             "Target": "Characters/Photographer",
             "FromFile": "assets/Characters/Photographer.png"
@@ -74,6 +74,12 @@
             "Action": "Load",
             "Target": "Portraits/Ballerina",
             "FromFile": "assets/Portraits/Ballerina.png"
+        },
+        {
+            "LogName": "Devina Sprite loader",
+            "Action":"Load",
+            "Target": "Characters/Ballerina",
+            "FromFile": "assets/Characters/Ballerina.png"
         },
         {
          "LogName": "Devina exists",
@@ -183,7 +189,7 @@
             },
             "When": {
                 "Season": "summer, fall, winter",
-                "Relationship:Photographer": "Unmarried"
+                "Relationship:Photographer": "None, Friendly, Met, Unmet"
             }
         }
     ]
