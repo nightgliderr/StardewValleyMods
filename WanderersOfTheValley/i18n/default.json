@@ -29,8 +29,10 @@
     "ariella.FlowerDance": "I've never been much of a dancer. Maybe it will change today.",
     "ariella.FlowerDance_y2": "It's a beautiful day to dance. I shoud've brought my camera.#$b#You think I can grab it and make it back in time?",
 
-    "devina.EggFestival":"",
-    "devina.EggFestival_y2":"",
-    "devina.FlowerDance": "",
-    "devina.FlowerDance_y2": ""
+    "devina.EggFestival":"What a nice day for the children to run around.",
+    "devina.EggFestival_y2":"Are you going to participate? Hopefully Abigial won't win! $h",
+    "devina.FlowerDance": "Oh to dance. It's the most beautiful thing out there. $h",
+    "devina.FlowerDance_y2": "I wish the people here hosted more events like this.",
+    "devina.Luau":"Did you bring something delicious? I put in pineapples. $h",
+    "devina.Luau_y2": "The mayor is very concerned over the soup. I wonder why."
 }
