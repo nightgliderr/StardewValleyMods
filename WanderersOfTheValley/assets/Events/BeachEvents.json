@@ -1,7 +1,6 @@
 {
     "Changes": [
         {
-            "LogName": "Beach Heart Events",
             "Action": "EditData",
             "Target": "Data/Events/Beach",
             "Entries": {

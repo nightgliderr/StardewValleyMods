@@ -1,7 +1,6 @@
 {
     "Changes": [
         {
-            "LogName": "Farmhouse Heart Events",
             "Action": "EditData",
             "Target": "Data/Events/FarmHouse",
             "Entries": {

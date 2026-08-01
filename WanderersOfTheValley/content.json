@@ -162,6 +162,11 @@
             "FromFile": "assets/Events/FarmhouseEvents.json"
         },
         {
+            "LogName": "Town Heart Events",
+            "Action": "Include",
+            "FromFile": "assets/Events/TownEvents.json"
+        },
+        {
             "Action": "Include",
             "FromFile": "assets/data/festivals.json"
         },

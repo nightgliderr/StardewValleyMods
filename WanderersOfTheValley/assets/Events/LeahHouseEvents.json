@@ -1,7 +1,6 @@
 {
     "Changes": [
         {
-            "LogName": "Leah Heart Events",
             "Action": "EditData",
             "Target": "Data/Events/LeahHouse",
             "Entries": {

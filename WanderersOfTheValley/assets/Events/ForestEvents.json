@@ -1,7 +1,6 @@
 {
     "Changes": [
         {
-            "LogName": "Forest Events",
             "Action": "EditData",
             "Target": "Data/Events/Forest",
             "Entries": {

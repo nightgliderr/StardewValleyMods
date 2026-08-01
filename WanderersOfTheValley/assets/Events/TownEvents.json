@@ -1,0 +1,12 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/Events/Town",
+            "Entries": {
+                "Ballerina_2Heart/t 600 1400/f Ballerina 500/k Ballerina_2Heart":
+                "spring1/x y/Ballerina x y z farmer x y z/skippable/pause 1000/move farmer x y z/end"
+            }
+        }
+    ]
+}

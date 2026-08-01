@@ -1,7 +1,6 @@
 {
     "Changes": [
         {
-            "LogName": "Mountain Heart Events",
             "Action": "EditData",
             "Target": "Data/Events/Mountain",
             "Entries": {
