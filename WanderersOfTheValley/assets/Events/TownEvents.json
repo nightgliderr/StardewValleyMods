@@ -4,7 +4,8 @@
             "Action": "EditData",
             "Target": "Data/Events/Town",
             "Entries": {
-                
+                "":
+                ""
             }
         }
     ]
