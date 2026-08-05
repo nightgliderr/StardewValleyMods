@@ -1,12 +1,16 @@
 {
-    "Introduction":"Hello. It's my first time here. My name is Devina.#$b#I've only come for a season. I don't stay in one place for long. It was nice meeting you.",
+    "Introduction":"Hello. It's my first time here. My name is Devina.#$b#I've only come for a season. I don't normally stay in one place for long.#$b#You must be the farmer I've been hearing about. It's nice to meet you.",
     "Mon":"I've always been an early riser. When the sun's up, I'm up.",
-    "Tue": "Ugh, all my joints crack. I'm like an old lady.",
-    "Wed": "",
+    "Mon2": "*Yawn* I woke up earlier than normal. It was still dark out.",
+    "Mon4": "I'm thinking of taking an aerobics class. You should join me! $h#$e#It's not a bad idea, just think about it!",
+    "Mon6": "Emily promised to make me a dress. I'm still waiting.",
+    "Mon8": "Hey, @! Are you sleeping well recently?#$e#Rest is important for a hard worker like you.",
+    "Tue": "Ugh, all my joints crack. I'm like an old lady.#$b#Maybe I should visit Harvey.",
+    "Wed": "I should pick up on some new hobbies. Maybe I should start a farm and beat you in profit. $h",
     "Thu": "How have you been, @? Is the farm good?",
-    "Fri": "",
-    "Sat": "",
-    "Sun": "*Yawn* I stayed up all night watching movies. $s#$b#Actions have consequences. $h",
+    "Fri": "I skipped my meditation this morning. No wonder why I feel restless.",
+    "Sat": "What a good day. Don't you think so, @?",
+    "Sun": "*Yawn* I stayed up all night watching movies.$s#$b#Actions have consequences. $h",
     "Rainy": "I've gotten so lazy, I used to practice when it rained.",
     "GreenRain": "What in the world is this?",
     "GreenRain_2": "A boy back in my dance academy rigged the sprinklers once. It rained red water. This reminds me of that.",
@@ -37,5 +41,5 @@
     "WinterStar_GiveGift_Before": "Hey, you better have given me something good!",
     "WinterStar_GiveGift_After_Spouse": "Oh how lovely, thank you dear.", 
     "WinterStar_GiveGift_After":"Nice! Thanks, @.",
-    "WipedMemory":"You look familiar. Have we met?"
+    "WipedMemory":"You look familiar... Have we met?"
 }

@@ -170,6 +170,11 @@
             "FromFile": "assets/Events/TownEvents.json"
         },
         {
+            "LogName": "Emily & Haley House Heart Events",
+            "Action": "Include",
+            "FromFile": "assets/Events/EmilyHaleyHouse.json"
+        },
+        {
             "Action": "Include",
             "FromFile": "assets/data/festivals.json"
         },
@@ -188,7 +193,12 @@
             "Action": "Include",
             "FromFile": "assets/data/MovieReactions.json"
         },
-                {
+        {
+            "LogName": "Mail",
+            "Action": "Include",
+            "FromFile": "assets/data/mail.json"
+        },
+        {
             "LogName": "Hide Ariella from Map Mod in Off-Seasons",
             "Action": "EditData",
             "Target": "Mods/Bouhm.NPCMapLocations/NPCs",
