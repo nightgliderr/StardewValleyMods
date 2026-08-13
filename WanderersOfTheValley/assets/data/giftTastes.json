@@ -5,7 +5,7 @@
             "Target": "Data/NPCGiftTastes",
             "Entries": {
                 "Photographer": "{{i18n:ariella.gift.love}}/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/{{i18n:ariella.gift.like}}/(O)392 (O)564/{{i18n:ariella.gift.dislike}}/(O)607/{{i18n:ariella.gift.hate}}/(O)303 (O)346 (O)348/{{i18n:ariella.gift.neutral}}/(O)838/",
-                "Ballerina": "{{i18n:devina.gift.love}}/(O)196 (O)212 (O)253 (O)564 (O)595 (O)610 (O)832/{{i18n:devina.gift.like}}/(O)204 (O)237 (O)340 (O)349 (O)395/{{i18n:devina.gift.dislike}}/(O)220/{{i18n:devina.gift.hate}}/(O)607 (O)459/{{i18n:devina.gift.neutral}}/(O)445/"
+                "Ballerina": "{{i18n:devina.gift.love}}/(O)196 (O)212 (O)253 (O)564 (O)595 (O)610 (O)832 (O)635/{{i18n:devina.gift.like}}/(O)204 (O)237 (O)340 (O)349 (O)395/{{i18n:devina.gift.dislike}}/(O)220/{{i18n:devina.gift.hate}}/(O)607 (O)459/{{i18n:devina.gift.neutral}}/(O)445/"
             }
         }
 		

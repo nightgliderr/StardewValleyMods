@@ -164,11 +164,11 @@
             "Action": "Include",
             "FromFile": "assets/Events/FarmhouseEvents.json"
         },
-        /*{
+        {
             "LogName": "Town Heart Events",
             "Action": "Include",
             "FromFile": "assets/Events/TownEvents.json"
-        },*/
+        },
         {
             "LogName": "Emily & Haley House Heart Events",
             "Action": "Include",

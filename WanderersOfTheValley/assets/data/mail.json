@@ -5,6 +5,7 @@
             "Target": "Data/Mail",
             "Entries": {
                 "PhotographerItems": "Dear @,^^I found some stuff while out capturing images. Maybe you'll like them.^    - Ariella%item id (O)103 1 (O)110 1 (O)121 1 (O)286 5 (O)347 1 (O)431 10 (O)516 1 %%[#]A Gift From Ariella",
+                "PhotographerFruit": "@,^^I found some fruit trees while I was out in the woods. Here's a portion for you! I hope you like them.^     - Ariella%item id (O)634 10 (O)635 10 (O)636 10 (O)637 10 (O)638 10 (O)613 10 %%[#]A Gift From Ariella",
                 "BallerinaCooking": "Dear @,^^I made something last night and thought you'd might enjoy it.^    - Devina^^P.S. Don't forget to take care of yourself!%item id (O)200 1 (O)228 1 (O)237 1 (O)240 1 (O)253 1 %%[#]A Gift From Devina",
                 "BallerinaInjury": "Hey,^^Thanks for listening to me yesterday. It was nice to get all this negativity off my mind. I guess I just needed someone to talk to.^^     - Devina[#]A Letter From Devina"
             }
