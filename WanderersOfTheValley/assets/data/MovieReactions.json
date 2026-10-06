@@ -15,17 +15,17 @@
 							"BeforeMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "I can't wait to see it! I always like watching movies. $h"
+								"Text": "{{i18n:ariella.beforeMovieLike}}"
 							},
 							"DuringMovie": {
 								"ResponsePoint": null,
-								"Script": "message \"Ariella watches with a fixated gaze. She glances at you and smiles.\"",
-								"Text": "Why aren't you watching? Don't miss it. $4"
+								"Script": "message \"{{i18n:ariella.duringMovieScriptLike}}\"",
+								"Text": "{{i18n:ariella.duringMovieLike}}"
 							},
 							"AfterMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "That was a great movie! $h"
+								"Text": "{{i18n:ariella.afterMovieLike}}"
 							}
 						},
 						"ID": "reaction_0"
@@ -38,17 +38,17 @@
 							"BeforeMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "I hope it's not too scary. I can't handle jumpscares."
+								"Text": "{{i18n:ariella.duringMovieScriptDislike}}"
 							},
 							"DuringMovie": {
 								"ResponsePoint": null,
-								"Script": "message \"Ariella is shielding her face with her hands.\"",
-								"Text": "Oh dear... I can't look! Please tell me when the scary part is over.$s"
+								"Script": "message \"{{i18n:ariella.duringMovieScriptDislike}}\"",
+								"Text": "{{i18n:ariella.duringMovieDislike}}"
 							},
 							"AfterMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "Take me to a happier movie next time. $7"
+								"Text": "{{i18n:ariella.afterMovieDislike}}"
 							}
 						},
 						"ID": "reaction_1"
@@ -61,17 +61,17 @@
 							"BeforeMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "Oh, I love this kind of movie! $h"
+								"Text": "{{i18n:ariella.beforeMovieLove}}"
 							},
 							"DuringMovie": {
 								"ResponsePoint": null,
-								"Script": "message \"Ariella watches the screen with a smile on her lips\"",
+								"Script": "message \"{{i18n:ariella.duringMovieScriptLove}}\"",
 								"Text": ""
 							},
 							"AfterMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "This was great! Did you see how well they captured it? I wish I could do that.$h"
+								"Text": "{{i18n:ariella.afterMovieSpringMovie}}"
 							}
 						},
 						"ID": "reaction_2"
@@ -84,17 +84,17 @@
 							"BeforeMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "Oh, I love this kind of movie! $h"
+								"Text": "{{i18n:ariella.beforeMovieLove}}"
 							},
 							"DuringMovie": {
 								"ResponsePoint": null,
-								"Script": "message \"Ariella watches the screen with a smile on her lips. She glances at you and her smile widens.\"",
+								"Script": "message \"{{i18n:ariella.duringMovieScriptLove}}\"",
 								"Text": ""
 							},
 							"AfterMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "What a lovely movie. I could watch it a dozen times and not get bored. $4"
+								"Text": "{{i18n:ariella.afterMovieLove}}"
 							}
 						},
 						"ID": "reaction_3"
@@ -112,17 +112,17 @@
 							"BeforeMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "I hope it's a good movie. $h"
+								"Text": "{{i18n:devina.beforeMovieLike}}"
 							},
 							"DuringMovie": {
 								"ResponsePoint": null,
-								"Script": "message \"Devina leans back comfortably and has a snack.\"",
+								"Script": "message \"{{i18n:devina.duringMovieScriptLike}}\"",
 								"Text": ""
 							},
 							"AfterMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "That was a great movie! Let's do this again sometime. $h"
+								"Text": "{{i18n:devina.afterMovieLike}}"
 							}
 						},
 						"ID": "reaction_0"
@@ -135,40 +135,40 @@
 							"BeforeMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "Make sure to not get too scared! $h"
+								"Text": "{{i18n:devina.beforeMovieHorror}}"
 							},
 							"DuringMovie": {
 								"ResponsePoint": null,
-								"Script": "message \"Devina leans forward with a fixated gaze. She doesn't flinch from a jumpscare.\"",
-								"Text": "C'mon, that wasn't even that bad."
+								"Script": "message \"{{i18n:devina.duringMovieScriptHorror}}\"",
+								"Text": "{{i18n:devina.duringMovieHorror}}"
 							},
 							"AfterMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "That was a great movie! Let's watch it again sometime! $h"
+								"Text": "{{i18n:devina.afterMovieLove}}"
 							}
 						},
 						"ID": "reaction_1"
 					},
                     {
                         "Tag": "comedy",
-						"Response": "dilike",
+						"Response": "dislike",
 						"Whitelist": [],
 						"SpecialResponses": {
 							"BeforeMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "I've never been one for comedy, we'll see."
+								"Text": "{{i18n:devina.beforeMovieComedy}}"
 							},
 							"DuringMovie": {
 								"ResponsePoint": null,
-								"Script": "message \"Devina watches through half-closed eyes.\"",
+								"Script": "message \"{{i18n:devina.duringMovieScriptComedy}}\"",
 								"Text": ""
 							},
 							"AfterMovie": {
 								"ResponsePoint": null,
 								"Script": "",
-								"Text": "It was an alright comedy. I didn't find it as funny as I should."
+								"Text": "{{i18n:devina.afterMovieDislike}}"
 							}
 						},
 						"ID": "reaction_2"

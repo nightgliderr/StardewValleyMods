@@ -34,5 +34,30 @@
     "devina.FlowerDance": "Oh to dance. It's the most beautiful thing out there. $h",
     "devina.FlowerDance_y2": "I wish the people here hosted more events like this.",
     "devina.Luau":"Did you bring something delicious? I put in pineapples. $h",
-    "devina.Luau_y2": "The mayor is very concerned over the soup. I wonder why."
+    "devina.Luau_y2": "The mayor is very concerned over the soup. I wonder why.",
+
+    // MOVIE DIALOGUE
+    "ariella.beforeMovieLike": "I can't wait to see it! I always like watching movies. $h",
+    "ariella.duringMovieScriptLike": "Ariella watches with a fixated gaze. She glances at you and smiles.",
+    "ariella.duringMovieLike": "Why aren't you watching? Don't miss it. $4",
+    "ariella.afterMovieLike": "That was a great movie! $h",
+    "ariella.beforeMovieDislike": "I hope it's not too scary. I can't handle jumpscares.",
+    "ariella.duringMovieScriptDislike": "Ariella is shielding her face with her hands.",
+    "ariella.duringMovieDislike": "Oh dear... I can't look! Please tell me when the scary part is over. $s",
+    "ariella.afterMovieDislike": "Take me to a happier movie next time. $7",
+    "ariella.beforeMovieLove": "Oh, I love this kind of movie! $h",
+    "ariella.duringMovieScriptLove": "Ariella watches the screen with a smile on her lips. She glances at you and her smile widens.",
+    "ariella.afterMovieLove": "What a lovely movie. I could watch it a dozen times and not get bored. $4",
+    "ariella.afterMovieSpringMovie": "This was great! Did you see how well they captured it? I wish I could do that. $h",
+
+    "devina.beforeMovieLike": "I hope it's a good movie. $h",
+    "devina.duringMovieScriptLike": "Devina leans back comfortably and has a snack.",
+    "devina.afterMovieLike": "That was a great movie! Let's do this again sometime. $h",
+    "devina.beforeMovieHorror": "Make sure to not get too scared! $h",
+    "devina.duringMovieScriptHorror": "Devina leans forward with a fixated gaze. She doesn't flinch from a jumpscare.",
+    "devina.duringMovieHorror": "C'mon, that wasn't even that bad.",
+    "devina.afterMovieLove": "That was a great movie! Let's watch it again sometime! $h",
+    "devina.beforeMovieComedy": "I've never been one for comedy, we'll see how it goes.",
+    "devina.duringMovieScriptComedy": "Devina watches through half-closed eyes.",
+    "devina.afterMovieDislike": "It was an alright comedy. I didn't find it as funny as I should."
 }

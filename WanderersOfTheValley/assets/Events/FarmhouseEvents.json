@@ -5,7 +5,10 @@
             "Target": "Data/Events/FarmHouse",
             "Entries": {
                 "Photographer_14Heart/t 600 1100/f Photographer 3500/k Photographer_14Heart":
-                "playful/x y/Photographer x y z farmer x y z/skippable/pause 1000/move farmer x y z/end"
+                "playful/x y/Photographer x y z farmer x y z/skippable/pause 1000/move farmer x y z/end",
+
+                "Ballerina_14Heart/t 600 1100/f Ballerina 3500/k Ballerina_14Heart":
+                "playful/x y/Ballerina x y z farmer x y z/skippable/pause 1000/move farmer x y z/end"
             }
         }
     ]
