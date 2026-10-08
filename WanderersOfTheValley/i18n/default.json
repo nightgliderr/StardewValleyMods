@@ -59,5 +59,15 @@
     "devina.afterMovieLove": "That was a great movie! Let's watch it again sometime! $h",
     "devina.beforeMovieComedy": "I've never been one for comedy, we'll see how it goes.",
     "devina.duringMovieScriptComedy": "Devina watches through half-closed eyes.",
-    "devina.afterMovieDislike": "It was an alright comedy. I didn't find it as funny as I should."
+    "devina.afterMovieDislike": "It was an alright comedy. I didn't find it as funny as I should.",
+
+    // MAIL 
+    "ariella.titleGiftMail": "A Gift From Ariella",
+    "ariella.titleLetterMail": "",
+    "devina.titleGiftMail": "A Gift From Devina",
+    "devina.titleLetterMail": "A Letter From Devina",
+    "ariella.itemsGiftMail": "Dear @,^^I found some stuff while out capturing images. Maybe you'll like them.",
+    "ariella.fruitGiftMail": "@,^^I found some fruit trees while I was out in the woods. Here's a portion for you! I hope you like them.",
+    "devina.foodGiftMail": "Dear @,^^I made something last night and thought you'd might enjoy it.^    - Devina^^P.S. Don't forget to take care of yourself!",
+    "devina.injuryMail": "Hey,^^Thanks for listening to me yesterday. It was nice to get all this negativity off my mind. I guess I just needed someone to talk to."
 }
