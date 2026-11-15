@@ -116,7 +116,19 @@
             "Target": "Characters/Dialogue/MarriageDialogueBallerina",
             "FromFile": "assets/Dialogue/dialogueMarriageBallerina.json"
         },
-        
+
+        //Npc #3
+        {
+         "LogName": "Matt exists",
+   		 "Action": "Include",
+   		 "FromFile": "assets/Dispositions/disposSurferBro1.json"
+    	},
+        {
+            "LogName": "SurferBro1 Dialogue loader",
+            "Action": "Load",
+            "Target": "Characters/Dialogue/SurferBro1",
+            "FromFile": "assets/Dialogue/dialogueSurferBro1.json"
+        },
         //General
         {
             "Action": "EditData",

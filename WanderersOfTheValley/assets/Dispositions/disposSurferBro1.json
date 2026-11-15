@@ -1,0 +1,45 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/Characters",
+            "Entries": {
+                "SurferBro1": {
+                    "Name": "SurferBro1",
+                    "DisplayName": "{{i18n:matt.displayName}}",
+                    "Gender": "Male",
+                    "Age":"Adult",
+                    "Manners":"Neutral",
+                    "SocialAnxiety": "Outgoing",
+                    "Optimism":"Positive",
+                    "IsDarkSkinned": false,
+                    "CanBeRomanced": true,
+                    "BirthSeason": "Summer",
+                    "BirthDay": "2",
+                    "HomeRegion": "Town",
+                    "CanSocialize": true,
+                    "SpouseAdopts": null,
+                    "SpouseWantsChildren": true,
+                    "SpouseGiftJealousy": null,
+                    "SpouseGiftJealousyFriendshipChange": -30,
+                    "DumpsterDiveFriendshipEffect": -5,
+                    "Calendar": "HiddenUntilMet",
+                    "SocialTab": "HiddenUntilMet",
+                    "CanReceiveGifts": true,
+                    "CanGreetNearbyCharacters": true,
+                    "IntroductionsQuest":false,
+                    "ItemDeliveryQuests": false,
+                    "WinterStarParticipant": false,
+                    "GiftTastes":"SurferBro1",
+                    "Home": [
+                        {   "Id": "Default",
+                            "Location":"Town",
+                            "Tile": {"X": 30, "Y": 49},
+                            "Direction":"Down" }
+                    ],
+                    "Schedules": ["Characters/schedules/SurferBro1"]
+                }
+            }
+        }
+    ]
+}
