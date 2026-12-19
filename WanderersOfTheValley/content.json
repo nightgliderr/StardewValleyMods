@@ -94,7 +94,7 @@
             }
             ]
         },
-
+        
         //Npc #2
         {
             "LogName":"Devina Portrait loader",
@@ -143,6 +143,45 @@
             "Target": "Characters/Dialogue/MarriageDialogueBallerina",
             "FromFile": "assets/Dialogue/dialogueMarriageBallerina.json"
         },
+        {
+            "Action": "Load",
+            "Target": "Maps/WanderersOfTheValley_BallerinaSpouseRoom",
+            "FromFile": "assets/SpouseRooms/BallerinaSpouseRoom.tmx" 
+        },
+        {
+            "Action": "EditMap",
+            "Target": "Maps/WanderersOfTheValley_BallerinaSpouseRoom",
+            "MapTiles": [
+            {
+                "Layer": "Front",
+                "Position": { "X": 4, "Y": 2 },
+                "SetProperties": {
+                    "Action": "Message WanderersOfTheValley_devina_computer"
+                }
+            },
+            {
+                "Layer": "Buildings",
+                "Position": { "X": 3, "Y": 8 },
+                "SetProperties": {
+                    "Action": "Message WanderersOfTheValley_devina_dumbbells"
+                }
+            },
+            {
+                "Layer": "Front",
+                "Position": { "X": 0, "Y": 2 },
+                "SetProperties": {
+                    "Action": "Message WanderersOfTheValley_devina_teddy"
+                }
+            },
+            {
+                "Layer": "Buildings",
+                "Position": { "X": 5, "Y": 6 },
+                "SetProperties": {
+                    "Action": "Message WanderersOfTheValley_devina_globe"
+                }
+            }
+            ]
+        },
 
         //Npc #3
         /*{
@@ -156,6 +195,7 @@
             "Target": "Characters/Dialogue/SurferBro1",
             "FromFile": "assets/Dialogue/dialogueSurferBro1.json"
         }, */
+
         //General
         {
             "Action": "EditData",
@@ -177,7 +217,11 @@
             "WanderersOfTheValley_ariella_book": "The book has annotations written by Ariella. Each page is covered in ink scribbles.",
             "WanderersOfTheValley_ariella_landscape": "One of Ariella's most recent images.",
             "WanderersOfTheValley_ariella_bookshelf": "Most books are photo albums of landscapes from around the world."
-            }
+            },
+            "WanderersOfTheValley_devina_computer": "The computer is full of recordings from Devina's dance lessons.",
+            "WanderersOfTheValley_devina_dumbbells": "Devina's weights. They are hard to lift.",
+            "WanderersOfTheValley_devina_teddy": "An old teddy bear from Devina's childhood.",
+            "WanderersOfTheValley_devina_globe": "Every city Devina has ever travelled is marked."
         },
         {
             "Action": "EditData",

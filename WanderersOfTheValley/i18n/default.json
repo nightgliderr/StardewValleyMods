@@ -19,10 +19,14 @@
     //SCHEDULE DIALOGUE RESPONSES
     "ariella.holding_camera": "Hold on... Let me get this picture right.",
 
-    //PHOTOGRAPHER SPOUSE ROOM FURNITURE 
-    "WanderersOfTheValley.ariella_book": "The book has annotations written by Ariella. Each page is covered in ink scribbles.",
+    //SPOUSE ROOM FURNITURE 
+    "WanderersOfTheValley.ariella.book": "The book has annotations written by Ariella. Each page is covered in ink scribbles.",
     "WanderersOfTheValley.ariella.bookshelf": "Most books are photo albums of landscapes from around the world.",
     "WanderersOfTheValley.ariella.landscape": "One of Ariella's most recent images.",
+    "WanderersOfTheValley.devina.computer": "The computer is full of recordings from Devina's dance lessons.",
+    "WanderersOfTheValley.devina.dumbbells": "Devina's weights. They are hard to lift.",
+    "WanderersOfTheValley.devina.teddy": "An old teddy bear from Devina's childhood.",
+    "WanderersOfTheValley.devina.globe": "Every city Devina has ever travelled is marked.",
 
     // FESTIVAL DIALOGUE
     "ariella.EggFestival": "My favorite childhood memories were always running around collecting eggs.#$b#And candy, of course. $1",

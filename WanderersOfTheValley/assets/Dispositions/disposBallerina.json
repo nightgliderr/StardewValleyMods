@@ -31,6 +31,15 @@
                     "ItemDeliveryQuests": false,
                     "WinterStarParticipant": false,
                     "GiftTastes":"Ballerina",
+                    "SpouseRoom": {
+                        "MapAsset": "WanderersOfTheValley_BallerinaSpouseRoom",
+                        "MapSourceRect": {
+                            "X": 0,
+                            "Y": 0,
+                            "Width": 6,
+                            "Height": 9 
+                        }
+                    },
                     "Home": [
                         {   "Id": "Default",
                             "Location":"Town",
