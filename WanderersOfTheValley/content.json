@@ -64,8 +64,35 @@
         },
         {
             "Action": "Load",
-            "Target": "Maps/WanderersOfTheValley_SpouseRoomMap",
-            "FromFile": "assets/PhotographerSpouseRoom.json" 
+            "Target": "Maps/WanderersOfTheValley_PhotographerSpouseRoom",
+            "FromFile": "assets/SpouseRooms/PhotographerSpouseRoom.tmx" 
+        },
+        {
+            "Action": "EditMap",
+            "Target": "Maps/WanderersOfTheValley_PhotographerSpouseRoom",
+            "MapTiles": [
+            {
+                "Layer": "Buildings",
+                "Position": { "X": 2, "Y": 7 },
+                "SetProperties": {
+                    "Action": "Message WanderersOfTheValley_ariella_book"
+                }
+            },
+            {
+                "Layer": "Buildings",
+                "Position": { "X": 4, "Y": 6 },
+                "SetProperties": {
+                    "Action": "Message WanderersOfTheValley_ariella_landscape"
+                }
+            },
+            {
+                "Layer": "Buildings",
+                "Position": { "X": 4, "Y": 2 },
+                "SetProperties": {
+                    "Action": "Message WanderersOfTheValley_ariella_bookshelf"
+                }
+            }
+            ]
         },
 
         //Npc #2
@@ -118,7 +145,7 @@
         },
 
         //Npc #3
-        {
+        /*{
          "LogName": "Matt exists",
    		 "Action": "Include",
    		 "FromFile": "assets/Dispositions/disposSurferBro1.json"
@@ -128,7 +155,7 @@
             "Action": "Load",
             "Target": "Characters/Dialogue/SurferBro1",
             "FromFile": "assets/Dialogue/dialogueSurferBro1.json"
-        },
+        }, */
         //General
         {
             "Action": "EditData",
@@ -141,6 +168,15 @@
                 "ballerina_sitting_ground": "24/24 24 25 25 27 27 27/27",
                 "ballerina_standing_ground": "27/27 25 25 24 24/0",
                 "ballerina_sleep": "30"
+            }
+        },
+        {
+            "Action": "EditData",
+            "Target": "Strings/StringsFromMaps",
+            "Entries": {
+            "WanderersOfTheValley_ariella_book": "The book has annotations written by Ariella. Each page is covered in ink scribbles.",
+            "WanderersOfTheValley_ariella_landscape": "One of Ariella's most recent images.",
+            "WanderersOfTheValley_ariella_bookshelf": "Most books are photo albums of landscapes from around the world."
             }
         },
         {

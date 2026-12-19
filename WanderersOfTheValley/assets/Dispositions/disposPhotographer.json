@@ -32,15 +32,15 @@
                     "ItemDeliveryQuests": false,
                     "WinterStarParticipant": false,
                     "GiftTastes": "Photographer",
-                    "SpouseRoom": null,/*{
-                        "MapAsset": "WanderersOfTheValley_SpouseRoomMap",
+                    "SpouseRoom": {
+                        "MapAsset": "WanderersOfTheValley_PhotographerSpouseRoom",
                         "MapSourceRect": {
                             "X": 0,
                             "Y": 0,
                             "Width": 6,
                             "Height": 9 
                         }
-                    },*/
+                    },
                     "Home": [
                         { 
                             "Id": "InRelationshipHome", 
