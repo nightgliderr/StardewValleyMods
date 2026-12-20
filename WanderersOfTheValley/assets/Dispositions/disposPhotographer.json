@@ -41,6 +41,15 @@
                             "Height": 9 
                         }
                     },
+                    "SpousePatio": {
+                        "MapAsset": "WanderersOfTheValley_SpousePatios",
+                        "MapSourceRect": { 
+                            "X": 0, 
+                            "Y": 0, 
+                            "Width": 4, 
+                            "Height": 4 
+                        }
+                    },
                     "Home": [
                         { 
                             "Id": "InRelationshipHome", 

@@ -216,12 +216,18 @@
             "Entries": {
             "WanderersOfTheValley_ariella_book": "The book has annotations written by Ariella. Each page is covered in ink scribbles.",
             "WanderersOfTheValley_ariella_landscape": "One of Ariella's most recent images.",
-            "WanderersOfTheValley_ariella_bookshelf": "Most books are photo albums of landscapes from around the world."
-            },
+            "WanderersOfTheValley_ariella_bookshelf": "Most books are photo albums of landscapes from around the world.",
             "WanderersOfTheValley_devina_computer": "The computer is full of recordings from Devina's dance lessons.",
             "WanderersOfTheValley_devina_dumbbells": "Devina's weights. They are hard to lift.",
             "WanderersOfTheValley_devina_teddy": "An old teddy bear from Devina's childhood.",
             "WanderersOfTheValley_devina_globe": "Every city Devina has ever travelled is marked."
+            }
+        },
+        {
+            "LogName": "Load custom spouse patio map",
+            "Action": "Load",
+            "Target": "Maps/WanderersOfTheValley_SpousePatios",
+            "FromFile": "assets/SpouseRooms/SpousePatio.tmx"
         },
         {
             "Action": "EditData",
