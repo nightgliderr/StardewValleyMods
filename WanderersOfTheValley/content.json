@@ -237,6 +237,7 @@
                 "Ballerina": "I'm so glad we will spend the rest of our lives together. $h"
             }
         },
+        // EVENTS
         {
             "LogName": "Forest Heart Events",
             "Action": "Include",
@@ -273,6 +274,7 @@
             "FromFile": "assets/Events/EmilyHaleyHouse.json"
         },
         {
+            "LogName": "Festivals",
             "Action": "Include",
             "FromFile": "assets/data/festivals.json"
         },

@@ -4,7 +4,7 @@
     "matt.displayName": "Matt",
     
     //GIFT RESPONSES
-    "ariella.gift.love": "Thank you @! This is the nicest gift ever!",
+    "ariella.gift.love": "Thank you, @! This is the nicest gift ever!",
     "ariella.gift.like":"Thanks, @! I'll make good use of this.",
     "ariella.gift.dislike":"Oh, I don't really like this. Thanks, I guess.",
     "ariella.gift.hate": "I never imagined you would give me something like this.",
@@ -15,6 +15,12 @@
     "devina.gift.dislike": "Mmm... It's fine.",
     "devina.gift.hate": "I'd prefer that you never give this ever again. $5",
     "devina.gift.neutral": "Thank you.",
+
+    "matt.gift.love": "Aw thanks, @! Don't go spoiling me now. $h",
+    "matt.gift.like": "Thank you, @! $h",
+    "matt.gift.dislike": "Uh... alright.",
+    "matt.gift.hate": "Never give me this ever again. $3",
+    "matt.gift.neutral": "Thanks.",
 
     //SCHEDULE DIALOGUE RESPONSES
     "ariella.holding_camera": "Hold on... Let me get this picture right.",

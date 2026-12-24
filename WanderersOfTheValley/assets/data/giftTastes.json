@@ -5,7 +5,8 @@
             "Target": "Data/NPCGiftTastes",
             "Entries": {
                 "Photographer": "{{i18n:ariella.gift.love}}/(O)60 (O)205 (O)222 (O)234 (O)253 (O)595/{{i18n:ariella.gift.like}}/(O)392 (O)564/{{i18n:ariella.gift.dislike}}/(O)607/{{i18n:ariella.gift.hate}}/(O)303 (O)346 (O)348/{{i18n:ariella.gift.neutral}}/(O)838/",
-                "Ballerina": "{{i18n:devina.gift.love}}/(O)196 (O)212 (O)253 (O)564 (O)595 (O)610 (O)832 (O)635/{{i18n:devina.gift.like}}/(O)204 (O)237 (O)340 (O)349 (O)395/{{i18n:devina.gift.dislike}}/(O)220/{{i18n:devina.gift.hate}}/(O)607 (O)459/{{i18n:devina.gift.neutral}}/(O)445/"
+                "Ballerina": "{{i18n:devina.gift.love}}/(O)196 (O)212 (O)253 (O)564 (O)595 (O)610 (O)832 (O)635/{{i18n:devina.gift.like}}/(O)204 (O)237 (O)340 (O)349 (O)395/{{i18n:devina.gift.dislike}}/(O)220/{{i18n:devina.gift.hate}}/(O)607 (O)459/{{i18n:devina.gift.neutral}}/(O)445/",
+                "SurferBro1": "{{i18n:matt.gift.love}}/(O)198 (O)212 (O)202 (O)209 (O)445/{{matt.gift.like}}/(O)342 (O)213 (O)393 (O)372 (O)228/{{matt.gift.dislike}}/(O)226 (O)225 (O)265/{{matt.gift.hate}}/(O)346 (O)348 (O)148 (O)162 (O)303/{{matt.gift.neutral}}/(O)397 (O)921/"
             }
         }
 		
