@@ -42,6 +42,26 @@
 						"Hot",
 						"Fatty"
 					]
+				},
+				"SurferBro1": {
+					"Name": "{{i18n:matt.displayName}}",
+					"LovedTags": [
+						"Hot",
+						"Fatty",
+						"Burger"
+					],
+					"LikedTags": [
+						"Candy",
+						"Sandwich",
+						"Joja",
+						"Sweet",
+						"Salty"
+					],
+					"DislikedTags": [
+						"Sour",
+						"Healthy",
+						"Gourmet"
+					]
 				} 
 			}
 		}
